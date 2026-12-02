@@ -2,8 +2,6 @@
 
 Ruge Lin and Guangxi Li · [arXiv:2611.40682v1](https://arxiv.org/abs/2611.40682v1) · 30 November 2026
 
-This project is an ongoing collaboration.
-
 ## When does a small probe loss certify a quantum gate?
 
 A set of pure probes can identify a target unitary exactly and give a square-root guarantee at small nonzero loss. Mayer and Knill asked which identifying menus give a linear guarantee. The criterion is that every operator having all probe rays as right eigenvectors must be scalar. The operator variance gap gives the **sharp global linear coefficient** when the criterion holds. A dissipative channel family attains the square-root order in the other identifying menus.
