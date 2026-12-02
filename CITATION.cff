@@ -9,8 +9,8 @@ authors:
 repository-code: https://github.com/GoGoKo699/Quantum-Training-Robustness
 url: https://arxiv.org/abs/2611.40682
 license: MIT
-version: '1.2.0'
-date-released: '2026-11-20'
+version: '2.0.0'
+date-released: '2026-12-02'
 preferred-citation:
   type: article
   authors:
