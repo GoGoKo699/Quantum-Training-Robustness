@@ -432,7 +432,16 @@ Set $`m=d-1`$ and substitute $`b=(1-dm\mu)/2`$ into Eq. [(B23)](#equation-b-23)
 (m^2+4)(d\mu)^2-2(m+2)d\mu+1=0,
 ```
 
-with roots $`d\mu=1/(m+2\pm2\sqrt m)`$. The smaller block eigenvalue must lie below half the trace, so $`2\mu-(a+b)=[(m^2+4)d\mu-(m+2)]/(2d)\lt 0`$. This selects the denominator $`m+2+2\sqrt m`$ and yields
+with roots $`d\mu=1/(m+2\pm2\sqrt m)`$. The smaller block eigenvalue must lie below half the trace, so
+
+```math
+\begin{gathered}
+2\mu-(a+b)\\
+=\frac{(m^2+4)d\mu-(m+2)}{2d}\lt 0.
+\end{gathered}
+```
+
+This selects the denominator $`m+2+2\sqrt m`$ and yields
 
 <a id="equation-b-25"></a>
 <a id="app-probe-geometry-eq-25"></a>

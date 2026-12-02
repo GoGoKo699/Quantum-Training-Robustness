@@ -586,7 +586,16 @@ For $`d=2^n`$, write $`j=\sum_{a=0}^{n-1}2^a j_a`$ and order the qubits by the b
 
 The menu has $`d+1`$ entries, exponential in $`n`$, and one ray is sampled per call.
 
-For two equally sampled mutually unbiased bases, the contribution of each basis to $`M`$ is the projector onto its diagonal operator subspace, scaled by $`1/(2d)`$. Indeed, the rank-one projectors of an orthonormal basis are orthonormal in the Frobenius inner product. The two diagonal subspaces both contain the identity. Their traceless parts are orthogonal, since for one projector $`P`$ from the first basis and another $`P'`$ from the second, $`\mathrm{Tr}[(P-I/d)(P'-I/d)]=\mathrm{Tr}(PP')-1/d=0`$. Thus $`M`$ has eigenvalue $`1/(2d)`$ on their traceless parts and is zero on the remaining traceless directions. The ensemble is balanced, so subtracting the largest traceless eigenvalue of $`M`$ from $`1/d`$ gives $`\mu_S=1/(2d)`$.
+For two equally sampled mutually unbiased bases, the contribution of each basis to $`M`$ is the projector onto its diagonal operator subspace, scaled by $`1/(2d)`$. Indeed, the rank-one projectors of an orthonormal basis are orthonormal in the Frobenius inner product. The two diagonal subspaces both contain the identity. Their traceless parts are orthogonal, since for one projector $`P`$ from the first basis and another $`P'`$ from the second,
+
+```math
+\begin{gathered}
+\mathrm{Tr}[(P-I/d)(P'-I/d)]\\
+=\mathrm{Tr}(PP')-1/d=0.
+\end{gathered}
+```
+
+Thus $`M`$ has eigenvalue $`1/(2d)`$ on their traceless parts and is zero on the remaining traceless directions. The ensemble is balanced, so subtracting the largest traceless eigenvalue of $`M`$ from $`1/d`$ gives $`\mu_S=1/(2d)`$.
 
 <a id="table-c-1"></a>
 
