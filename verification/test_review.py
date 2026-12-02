@@ -12,12 +12,12 @@ import json
 from pathlib import Path
 import subprocess
 import tempfile
-from types import ModuleType
+from types import ModuleType, SimpleNamespace
 import unittest
 from unittest.mock import MagicMock, patch
 
 import capture_hosted
-from capture_hosted import DOM_SCAN, collect_source_pages, validate_capture, validate_report
+from capture_hosted import DOM_SCAN, collect_source_pages, load_hosted_page, validate_capture, validate_report
 from check_structure import math_expressions
 
 
@@ -88,6 +88,22 @@ class ReportTests(unittest.TestCase):
             value[field] = bad
             with self.subTest(field=field), self.assertRaises(AssertionError):
                 validate_capture(value, 2)
+
+
+class HostedNavigationTests(unittest.TestCase):
+    def test_retries_transient_statuses_with_bounded_waits(self):
+        url = 'https://github.com/example/repo/blob/ref/README.md'
+        for statuses, expected, waits in [
+            ([503, 502, 200], 200, [2000, 6000]),
+            ([404], 404, []),
+            ([503, 503, 503, 503], 503, [2000, 6000, 12000]),
+        ]:
+            with self.subTest(statuses=statuses):
+                page = MagicMock()
+                page.goto.side_effect = [SimpleNamespace(status=status) for status in statuses]
+                self.assertEqual(load_hosted_page(page, url), expected)
+                self.assertEqual([call.args[0] for call in page.goto.call_args_list], [url] * len(statuses))
+                self.assertEqual([call.args[0] for call in page.wait_for_timeout.call_args_list], waits)
 
 
 class ProvenanceTests(unittest.TestCase):

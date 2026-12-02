@@ -60,6 +60,18 @@ DOM_SCAN = r"""root => {
 }"""
 
 
+def load_hosted_page(page, url: str) -> int | None:
+    """Retry brief service failures without relaxing page validation."""
+    for delay in (0, 2, 6, 12):
+        if delay:
+            page.wait_for_timeout(delay * 1000)
+        response = page.goto(url, wait_until='domcontentloaded', timeout=60000)
+        status = response.status if response else None
+        if status not in {429, 500, 502, 503, 504}:
+            break
+    return status
+
+
 def validate_capture(item: dict, expected: int) -> None:
     """Fail closed on partial rendering, including GitHub's macro-error boxes."""
     if item.get('http_status') != 200:
@@ -163,8 +175,7 @@ def main() -> int:
             url = f'https://github.com/{args.repo}/blob/{ref}/{filename}'
             item = {'path': filename, 'url': url, 'source_blob': blob, 'expected_math': expected}
             try:
-                response = page.goto(url, wait_until='domcontentloaded', timeout=60000)
-                item['http_status'] = response.status if response else None
+                item['http_status'] = load_hosted_page(page, url)
                 if item['http_status'] != 200:
                     raise RuntimeError(f'HTTP status {item["http_status"]}')
                 article = page.locator('article.markdown-body').first
