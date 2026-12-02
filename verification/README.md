@@ -69,7 +69,7 @@ python3 verification/Graph/check_figures.py --output-dir review-output/figures
 
 ## Navigation and learning-map checks
 
-The standard-library [source checker](check_structure.py) validates relative links and their anchors, mathematical fences and grouping braces, the ordered M01–M30 map, its five required fields per milestone, and backward dependencies. It also checks the 13/17 phase allocation and the selected anchor in the reading entrypoints.
+The standard-library [source checker](check_structure.py) validates relative links and their anchors, mathematical fences and grouping braces, the ordered M01–M30 map, its five required fields per milestone, and backward dependencies. It checks the 13/17 phase allocation and the selected anchor in the reading entrypoints. It also confirms that the [paper crosswalk](../review/PAPER_MAP.md) and its [JSON counterpart](../review/paper-map.json) agree and cover every explicit item anchor in the Markdown paper.
 
 Two additional guards address failures observed in this repository's actual GitHub rendering: raw less-than signs inside mathematical expressions and the `\operatorname` macro. The repaired notation uses `\lt` and upright operator labels with explicit spacing. The guards apply only to math, not to HTML anchors, links, program code, or a general TeX document.
 

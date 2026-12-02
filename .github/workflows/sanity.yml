@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, 'verification/**']
-    paths: ['**.md', 'llms.txt', 'references/**', 'verification/**', '.github/workflows/sanity.yml']
+    paths: ['**.md', 'CITATION.cff', 'references/**', 'review/**', 'science/paper/**', 'verification/**', '.github/workflows/sanity.yml']
 
 permissions:
   contents: read
@@ -60,7 +60,7 @@ jobs:
         run: python -m pip install numpy==2.3.5 -r verification/requirements-browser.txt
       - name: Check explicit mathematics
         run: python verification/check_math.py | tee review-output/math.txt
-      - name: Check navigation and the common learning map
+      - name: Check navigation and the learning and paper maps
         if: always()
         run: python verification/check_structure.py | tee review-output/structure.txt
       - name: Install Chromium
