@@ -8,7 +8,7 @@
 2. Work through [the one-qubit example](../science/worked_example.md) and [the paper’s dissipative witness](../science/paper/section-02.md#heading-ii-b). The third ray detects the same error at first order.
 3. Follow the [Kraus identities](../science/paper/section-03.md#equation-9) to the [sharp global coefficient](../science/paper/section-03.md#theorem-1). Then compare [the best gap at a fixed menu size](../science/paper/section-04.md#theorem-2) with [the bound under a noise promise](../science/paper/section-05.md#proposition-1).
 4. Read how [one channel is hard on every probe](../science/paper/section-06.md#heading-vi-a) and how [the fidelity converse](../science/paper/section-06.md#heading-vi-b) extends the lower bound to adaptive choices and collective output measurements.
-5. Finish with [the independent-register theorem](../science/paper/section-07.md#theorem-4) and [Table I](../science/paper/section-07.md#table-1). The [reproduction command](../verification/Graph/README.md#reproduce-the-manuscript-table) checks the five finite comparisons.
+5. Finish with [the independent-register theorem](../science/paper/section-07.md#theorem-4) and [Table I](../science/paper/section-07.md#table-1).
 
 ## Access and resource assumptions
 
@@ -31,22 +31,6 @@ Run [the finite checks](#reproduce-the-evidence) from the repository root. The l
 
 ## Reproduce the evidence
 
-From the repository root, run the [finite mathematical checks](../verification/README.md#run-the-checks).
-
-```bash
-python3 -m pip install -r verification/requirements.txt
-python3 verification/check_math.py
-```
-
-Expect `PASS 234 finite checks in 26 groups`. Most numerical equalities use absolute and relative tolerances of `2e-10`. The checks that approach the sharp local and product coefficients use `5e-4` and `8e-4`, respectively, to accommodate finite-parameter corrections. The [verification guide](../verification/README.md#operator-space-and-numerical-tolerances) records the seed, test cases, and the scalar product formulas used for large registers.
-
-Follow the [Table I recipe](../verification/Graph/README.md#reproduce-the-manuscript-table) to reproduce the five pairs of necessary two-direction and sufficient three-probe counts at `alpha = 0.05`. The table compares finite bounds. The asymptotic optimality claim follows from Theorem 4. For the companion plots, use the pinned plotting environment and regenerate into a separate directory.
-
-```bash
-python3 -m pip install -r verification/Graph/requirements.txt
-python3 verification/Graph/check_figures.py --output-dir review-output/figures
-```
-
-The generator runs 2,479 checks. The figure verifier compares both PDFs byte for byte, compares numerical data at relative tolerance `5e-13` and absolute tolerance `2e-15`, and checks the stored source hashes. The PDFs illustrate the analysis. The arXiv paper contains Table I and no figures.
-
-The [source and browser checks](../verification/README.md#navigation-and-learning-map-checks) assess cross-links, mathematical display, and the 30-milestone learning route. The [hosted capture](../verification/README.md#actual-hosted-mathematical-rendering) inspects GitHub rendering at a specific committed revision. [Related work](../references/RELATED_WORK.md) traces prior identification, exponent, design, and fidelity-converse results.
+- [Run the finite mathematical checks](../verification/README.md#run-the-checks).
+- [Reproduce all five rows of Table I](../verification/Graph/README.md#reproduce-the-manuscript-table).
+- [Regenerate and verify the companion plots](../verification/Graph/README.md#verify-a-fresh-run).

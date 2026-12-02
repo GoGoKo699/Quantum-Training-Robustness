@@ -78,7 +78,7 @@ python3 verification/check_structure.py
 python3 verification/test_review.py -v
 ```
 
-The [regression fixtures](test_review.py) check the source guards, committed-source provenance, complete-versus-partial capture reports, startup failure, and error-message handling. Without the optional browser, 23 source/capture-report tests run and three DOM fixtures are explicitly skipped. With Chromium installed, run all 26:
+The [regression fixtures](test_review.py) check the source guards, committed-source provenance, capture completeness, startup failures, transient HTTP retries, and renderer errors. Without the optional browser, 24 tests run and three DOM fixtures are skipped. With Chromium installed, all 27 tests run with this command.
 
 ```bash
 QTR_BROWSER_TESTS=1 python3 verification/test_review.py -v

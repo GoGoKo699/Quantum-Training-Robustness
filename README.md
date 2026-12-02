@@ -18,18 +18,11 @@ Mayer and Knill asked which identifying probe menus give a linear guarantee at s
 | [Theorem 2](science/paper/section-04.md#theorem-2) · Probe design | For arbitrary positive weights on $`d\lt N\le d^2`$ distinct rays, $`C_S\ge d(N-1)/[(d+1)(N-d)]`$. Uniform equiangular tight frames attain equality whenever they exist. |
 | [Proposition 1](science/paper/section-05.md#proposition-1) · Noise promises | Every connected spanning menu has a sharp linear bound for unital channels. A quantitative nonunitality budget controls the crossover to square-root robustness. |
 | [Theorem 3](science/paper/section-06.md#theorem-3) · Optimal call count | At fixed dimension and menu with ideal target-output projectors, a positive optimized gap $`\mu_*`$ gives the optimal asymptotic call count $`\log(1/\alpha)/[(d+1)\mu_*\delta]`$ as $`\delta`$ and $`\alpha`$ jointly vanish. The converse allows adaptive classical choices of fresh probes and collective output measurements. |
-| [Theorem 4](science/paper/section-07.md#theorem-4) · Two versus three global probes | With a product-unitary target and an exact product of $`n`$ qubit channels, the third specified probe changes the optimal whole-register call order from $`n\delta^{-2}\log(1/\alpha)`$ to $`\delta^{-1}\log(1/\alpha)`$, uniformly in $`n`$. |
+| [Theorem 4](science/paper/section-07.md#theorem-4) and [Table I](science/paper/section-07.md#table-1) · Two versus three global probes | With a product-unitary target and an exact product of $`n`$ qubit channels, the third specified probe changes the optimal whole-register call order from $`n\delta^{-2}\log(1/\alpha)`$ to $`\delta^{-1}\log(1/\alpha)`$, uniformly in $`n`$. |
 
 ## Read the science
 
 Read the [full arXiv v1 article](science/paper/README.md) or open the [arXiv PDF](https://arxiv.org/pdf/2611.40682v1). To find a specific equation, statement, table, or reference, use the [paper map](review/PAPER_MAP.md). The [companion science pages](science/README.md) give a topic-based route through the proofs and [related work](references/RELATED_WORK.md).
-
-| To understand | Read |
-|---|---|
-| How two and three probes see the same qubit error | [Worked qubit example](science/worked_example.md) |
-| Why the variance gap controls risk and which menus optimize it | [Sharp robustness](science/robustness.md) and [optimal probe design](science/optimal_design.md) |
-| Why adaptive selection cannot improve the leading call count | [Certification proof](science/certification.md) |
-| What changes for independent qubits and how calls are charged | [Product-channel proof](science/product_channels.md) and [Table I](science/paper/section-07.md#table-1) |
 
 The target is unitary, and the implementation may be any completely positive, trace-preserving (CPTP) channel. Certification compares the exact target with a fixed alternative whose Haar-average infidelity on the full system is at least $`\delta`$. Each call uses the same memoryless channel once on a fresh probe selected by a classical label. Conditional on that label, the preparation is independent of retained memory. Outputs may be stored and measured collectively. The call count is a worst-case cap. With one fresh trusted pure target copy per call, SWAP comparison preserves the precision exponents with a sufficient leading call bound twice that of the ideal-projector protocol.
 
