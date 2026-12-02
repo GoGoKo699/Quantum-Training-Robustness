@@ -2,7 +2,7 @@
 
 The central question is whether a finite pure-state training menu controls the error of a quantum operation on a new input. The argument proceeds from an exact operator identity to geometry, optimal design, and an operational certification theorem.
 
-[Read the full arXiv v1 article](paper/README.md) or [find an item in the paper map](../review/PAPER_MAP.md). The pages below develop the companion arguments and examples by topic.
+[Read the full arXiv v1 article](paper/README.md), [start with a worked qubit example](worked_example.md), or [find an item in the paper map](../review/PAPER_MAP.md). The pages below develop the companion arguments and examples by topic.
 
 ## Manuscript statements
 
@@ -23,7 +23,7 @@ For a guided introduction, follow the [30 milestones](../learning/MILESTONES.md)
 | [Product channels](product_channels.md) | How does one extra global probe change the cost for independent qubit channels? | The qubit construction, the certification converse, and exact tensor factorization. |
 | [Interpretation](interpretation.md) | What do the theorems imply for quantum training and for an actual resource count? | The conclusions above; detailed proofs can be followed through the links. |
 
-For a conceptual first pass, read the model and interpretation, then the two-probe qubit example in probe geometry. For a proof-oriented pass, follow the table from robustness through certification. The product-channel application can then be read as a complete worked consequence.
+For a first pass, the [worked qubit example](worked_example.md) connects the exact survival losses to a register-level call comparison. For a proof-oriented pass, follow the table from robustness through certification, then read the product-channel application.
 
 ## The chain of claims
 

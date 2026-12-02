@@ -14,6 +14,8 @@ Corresponding author: [liguangxi@quantumsc.cn](mailto:liguangxi@quantumsc.cn).
 
 [arXiv:2611.40682v1](https://arxiv.org/abs/2611.40682v1) · [PDF](https://arxiv.org/pdf/2611.40682v1) · [TeX source](https://arxiv.org/src/2611.40682v1)
 
+[Worked example](../worked_example.md) · [Companion science](../README.md) · [Reviewer guide](../../review/README.md) · [30 learning milestones](../../learning/MILESTONES.md) · [Repository home](../../README.md)
+
 <a id="abstract"></a>
 
 ## Abstract
