@@ -4,21 +4,21 @@
 
 ## A direct path through the argument
 
-1. Set the target, risk threshold, and decision errors in the [fresh-input certification model](../science/paper/section-02.md#heading-ii-a). The verifier chooses each probe by a classical label and may retain quantum outputs.
-2. Work through [the one-qubit example](../science/worked_example.md) and [the paper’s dissipative witness](../science/paper/section-02.md#heading-ii-b). The third ray detects the same error at first order.
-3. Follow the [Kraus identities](../science/paper/section-03.md#equation-9) to the [sharp global coefficient](../science/paper/section-03.md#theorem-1). Then compare [the best gap at a fixed menu size](../science/paper/section-04.md#theorem-2) with [the bound under a noise promise](../science/paper/section-05.md#proposition-1).
-4. Read how [one channel is hard on every probe](../science/paper/section-06.md#heading-vi-a) and how [the fidelity converse](../science/paper/section-06.md#heading-vi-b) extends the lower bound to adaptive choices and collective output measurements.
-5. Finish with [the independent-register theorem](../science/paper/section-07.md#theorem-4) and [Table I](../science/paper/section-07.md#table-1).
+1. The [fresh-input certification model](../science/paper/section-02.md#heading-ii-a) sets the target, risk threshold, and decision errors. The verifier chooses probes by classical labels and may retain quantum outputs.
+2. In [the one-qubit example](../science/worked_example.md), [the dissipative witness](../science/paper/section-02.md#heading-ii-b) gives an error that the third ray detects at first order.
+3. The [Kraus identities](../science/paper/section-03.md#equation-9) lead to the [sharp global coefficient](../science/paper/section-03.md#theorem-1). The next results bound [the gap at a fixed menu size](../science/paper/section-04.md#theorem-2) and treat [the case of a noise promise](../science/paper/section-05.md#proposition-1).
+4. The lower bound starts with [one channel that is hard on every probe](../science/paper/section-06.md#heading-vi-a). The [fidelity converse](../science/paper/section-06.md#heading-vi-b) extends it to adaptive choices and collective output measurements.
+5. [The independent-register theorem](../science/paper/section-07.md#theorem-4) gives the call laws. [Table I](../science/paper/section-07.md#table-1) gives the finite comparisons.
 
 ## Access and resource assumptions
 
-The basic comparison is between a known unitary target and a fixed, memoryless channel with Haar-average gate infidelity at least $`\delta`$. Both decision errors are bounded by $`\alpha`$. Each device call uses one fresh pure probe. Its classical label may depend on retained quantum outputs, and the verifier may measure those outputs collectively. Conditional on its label, the prepared probe is independent of retained memory. The achievable call bounds use ideal target-output projectors. See [the certification model](../science/model.md#4-certification-access) and the [adaptive fidelity argument](../science/certification.md#adaptive-cq-fidelity-lemma).
+The verifier compares a known unitary target with a fixed, memoryless channel whose Haar-average gate infidelity is at least $`\delta`$. Each decision error is at most $`\alpha`$. On each call, the verifier chooses one fresh pure probe by a classical label, which may depend on the retained quantum outputs. Given the label, the verifier prepares the probe independently of retained memory. Those outputs may be measured jointly. The achievable call bounds use ideal target-output projectors. See [the certification model](../science/model.md#4-certification-access) and the [adaptive fidelity argument](../science/certification.md#adaptive-cq-fidelity-lemma).
 
 The call cap is worst case, including protocols with early stopping. The number of available probe settings, the costs of preparing probes and implementing target-output tests, and the number of device calls are separate resources. [The paid-reference extension](../science/certification.md#trusted-pure-target-references) consumes one fresh trusted pure target copy per call. It preserves the precision exponents and gives a sufficient leading call bound twice that of the ideal-projector protocol. In the product application, one whole-register call uses each of the $`n`$ local channels once. The [resource accounting](../science/product_channels.md#7-physical-resources-and-scope) gives both totals.
 
 ## Statements, proofs, and finite checks
 
-Run [the finite checks](#reproduce-the-evidence) from the repository root. The last column names the corresponding groups printed by the verifier, with links to the implementation. The linked proofs establish optimality and uniform bounds over the stated mathematical classes.
+Each row gives the assumptions, proof location, and relevant numerical check groups. The last column links to the implementation and uses the names printed by the verifier. Run [the finite checks](#reproduce-the-evidence) from the repository root. The proofs establish optimality and uniform bounds over the stated classes.
 
 | Paper result | Assumptions and scope | Full argument | Finite evidence |
 |---|---|---|---|

@@ -4,13 +4,13 @@ Ruge Lin and Guangxi Li · [arXiv:2611.40682v1](https://arxiv.org/abs/2611.40682
 
 ## When does a small probe loss certify a quantum gate?
 
-Two pure-state probes can identify a qubit gate exactly with perfect data while responding only quadratically to a weak dissipative error. A third probe detects the same error at first order. Start with the [worked qubit example](science/worked_example.md) to see the effect on survival losses and how it carries over to the cost of certifying a register of independent qubit channels.
+A suitable pair of pure-state probes identifies a qubit gate exactly if both survive with certainty. In the [worked qubit example](science/worked_example.md), their mean loss grows quadratically with the strength of a weak dissipative error. A third probe detects the same error at first order. The example connects those survival losses to the cost of certifying a register of independent qubit channels.
 
 [Read the paper](science/paper/README.md) · [Learn the project](#learn-the-project) · [Review the argument](review/README.md) · [Verify and reproduce](#verify-and-reproduce)
 
 ## Main results
 
-Mayer and Knill asked which identifying probe menus give a linear guarantee at small nonzero loss. The answer depends on the operators that have all probe rays as right eigenvectors. The resulting variance gap determines both the sharp global linear coefficient and, after optimizing the probe weights, the leading fixed-menu certification cost.
+Mayer and Knill asked when a menu that identifies the gate also gives a linear guarantee at small nonzero loss. The answer depends on which operators have every probe ray as a right eigenvector. A positive operator variance gap gives the sharp global linear coefficient. Optimizing the gap over probe weights gives the leading certification cost for a fixed menu.
 
 | Paper result | What it establishes |
 |---|---|
@@ -24,21 +24,23 @@ Mayer and Knill asked which identifying probe menus give a linear guarantee at s
 
 Read the [full arXiv v1 article](science/paper/README.md) or open the [arXiv PDF](https://arxiv.org/pdf/2611.40682v1). To find a specific equation, statement, table, or reference, use the [paper map](review/PAPER_MAP.md). The [companion science pages](science/README.md) give a topic-based route through the proofs and [related work](references/RELATED_WORK.md).
 
-The target is unitary, and the implementation may be any completely positive, trace-preserving (CPTP) channel. Certification compares the exact target with a fixed alternative whose Haar-average infidelity on the full system is at least $`\delta`$. Each call uses the same memoryless channel once on a fresh probe selected by a classical label. Conditional on that label, the preparation is independent of retained memory. Outputs may be stored and measured collectively. The call count is a worst-case cap. With one fresh trusted pure target copy per call, SWAP comparison preserves the precision exponents with a sufficient leading call bound twice that of the ideal-projector protocol.
+The target is unitary. The alternative can be any fixed completely positive, trace-preserving (CPTP) channel whose Haar-average infidelity on the full system is at least $`\delta`$. For each call, the verifier chooses a classical label and prepares the corresponding fresh probe independently of retained memory given that label. The same memoryless channel acts on the probe once. The verifier can keep the outputs for a collective measurement.
+
+The call count is a worst-case cap. A SWAP comparison uses one fresh trusted pure copy of the target output per call and preserves the precision exponents. Its sufficient leading call bound is twice the bound for ideal target-output projectors.
 
 One whole-register call in the product application invokes all $`n`$ local channels once. A budget of $`T`$ whole-register calls therefore uses $`nT`$ local invocations. The [interpretation notes](science/interpretation.md) track preparation costs, noisy baselines, and the implications for training.
 
 ## Learn the project
 
-The single educational anchor is **John Watrous, *The Theory of Quantum Information* (2018)**. The [Watrous bridge](learning/WATROUS_BRIDGE.md) identifies relevant sections of the author's standard-layout pre-publication version, translates the notation, and connects the textbook foundations to the operator gap, physical noise witness, certification converse, and product-channel application. Root versus squared fidelity and the restricted input-access model are kept explicit.
+The reading guide follows **John Watrous, *The Theory of Quantum Information* (2018)**. The [Watrous bridge](learning/WATROUS_BRIDGE.md) points to sections of the author's standard-layout pre-publication version and translates the notation. It connects that material to the operator gap, the physical noise witness, the certification converse, and the product-channel result. It also distinguishes root from squared fidelity and spells out which inputs the verifier can prepare.
 
-The [30-milestone map](learning/MILESTONES.md) contains **13 background/preliminaries milestones** and **17 narrative/innovation milestones**. It moves from individual states and channels to the complete experiment, then from the operator mechanism to optimal resource laws. Each milestone includes a central question, an understanding target, earlier dependencies, a conceptual connection, and scientific source pointers.
+The [30-milestone map](learning/MILESTONES.md) starts with **13 milestones** on states, channels, and the certification experiment. The next **17** connect the operator mechanism to optimal resource bounds. Each milestone states the question to answer and what to understand, identifies the preceding milestones it uses, and explains how it fits with the argument and its sources.
 
-The map is common to all readers and independent of personal assessment records. Use it with the bridge for self-directed study, or follow the [scientific map](science/README.md) directly for the proofs.
+The same map serves every reader and is independent of personal assessment records. Use it with the bridge to study at your own pace, or go to the [scientific map](science/README.md) for the proofs.
 
 ## Verify and reproduce
 
-The analytical proofs are accompanied by a [NumPy verification script](verification/check_math.py). It checks the explicit Kraus channels, spectra, sharp-coefficient limits, and product formulas. The recorded run passed **234 finite checks in 26 groups**; its environment, seed, tolerances, and coverage are documented in [Verification](verification/README.md).
+The [NumPy script](verification/check_math.py) checks explicit Kraus channels, spectra, sharp-coefficient limits, and product formulas. The recorded run passed **234 finite checks in 26 groups**. The [verification guide](verification/README.md) gives the environment, seed, tolerances, and coverage.
 
 From the repository root:
 
