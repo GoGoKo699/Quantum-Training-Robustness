@@ -1,0 +1,4443 @@
+{
+  "paper": {
+    "title": "Probe Geometry and the Cost of Quantum Gate Certification",
+    "arxiv_id": "2611.40682",
+    "version": "v1",
+    "version_url": "https://arxiv.org/abs/2611.40682v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40682v1"
+  },
+  "items": [
+    {
+      "type": "title",
+      "number": null,
+      "title": "Probe Geometry and the Cost of Quantum Gate Certification · Authors, affiliations and notes",
+      "latex_label": null,
+      "target": "../science/paper/README.md#paper-title",
+      "aliases": [],
+      "pdf_page": 1,
+      "group": "Paper and abstract"
+    },
+    {
+      "type": "abstract",
+      "number": null,
+      "title": "Abstract",
+      "latex_label": null,
+      "target": "../science/paper/README.md#abstract",
+      "aliases": [],
+      "pdf_page": 1,
+      "group": "Paper and abstract"
+    },
+    {
+      "type": "section",
+      "number": "I",
+      "title": "Introduction",
+      "latex_label": "main-introduction",
+      "target": "../science/paper/section-01.md#section-i",
+      "aliases": [
+        "main-introduction"
+      ],
+      "pdf_page": 1,
+      "group": "I · Introduction"
+    },
+    {
+      "type": "paragraph",
+      "number": null,
+      "title": "The exponent question and earlier verification bounds.",
+      "latex_label": null,
+      "target": "../science/paper/section-01.md#the-exponent-question-and-earlier-verification-bounds",
+      "aliases": [],
+      "pdf_page": 1,
+      "group": "I · Introduction"
+    },
+    {
+      "type": "paragraph",
+      "number": null,
+      "title": "Optimal probe design and certification cost.",
+      "latex_label": null,
+      "target": "../science/paper/section-01.md#optimal-probe-design-and-certification-cost",
+      "aliases": [],
+      "pdf_page": 1,
+      "group": "I · Introduction"
+    },
+    {
+      "type": "section",
+      "number": "II",
+      "title": "The certification task and a two-probe obstruction",
+      "latex_label": "main-model",
+      "target": "../science/paper/section-02.md#section-ii",
+      "aliases": [
+        "main-model"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "subsection",
+      "number": "II A",
+      "title": "Losses and physical access",
+      "latex_label": null,
+      "target": "../science/paper/section-02.md#heading-ii-a",
+      "aliases": [],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "1",
+      "title": "Weighted pure-probe menu",
+      "latex_label": "main-ensemble",
+      "target": "../science/paper/section-02.md#equation-1",
+      "aliases": [
+        "main-ensemble"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "2",
+      "title": "Probe survival losses and their weighted mean",
+      "latex_label": "main-loss",
+      "target": "../science/paper/section-02.md#equation-2",
+      "aliases": [
+        "main-loss"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "3",
+      "title": "Haar-average gate infidelity",
+      "latex_label": "main-risk",
+      "target": "../science/paper/section-02.md#equation-3",
+      "aliases": [
+        "main-risk"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "4",
+      "title": "Entanglement fidelity and average gate infidelity",
+      "latex_label": "main-entanglement-fidelity",
+      "target": "../science/paper/section-02.md#equation-4",
+      "aliases": [
+        "main-entanglement-fidelity"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "subsection",
+      "number": "II B",
+      "title": "A dissipative error that is hard to detect",
+      "latex_label": null,
+      "target": "../science/paper/section-02.md#heading-ii-b",
+      "aliases": [],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "5",
+      "title": "Physical dissipative qubit witness",
+      "latex_label": "main-qubit-kraus",
+      "target": "../science/paper/section-02.md#equation-5",
+      "aliases": [
+        "main-qubit-kraus"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "6",
+      "title": "Per-probe survival losses for the qubit witness",
+      "latex_label": "main-qubit-errors",
+      "target": "../science/paper/section-02.md#equation-6",
+      "aliases": [
+        "main-qubit-errors"
+      ],
+      "pdf_page": 2,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "equation",
+      "number": "7",
+      "title": "Exact two-probe loss and risk for the qubit witness",
+      "latex_label": "main-qubit-curve",
+      "target": "../science/paper/section-02.md#equation-7",
+      "aliases": [
+        "main-qubit-curve"
+      ],
+      "pdf_page": 3,
+      "group": "II · The certification task and a two-probe obstruction"
+    },
+    {
+      "type": "section",
+      "number": "III",
+      "title": "The linear-versus-square-root transition",
+      "latex_label": "main-gap",
+      "target": "../science/paper/section-03.md#section-iii",
+      "aliases": [
+        "main-gap"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "8",
+      "title": "Operator variance gap",
+      "latex_label": "main-gap-definition",
+      "target": "../science/paper/section-03.md#equation-8",
+      "aliases": [
+        "main-gap-definition"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "9",
+      "title": "Exact Kraus identities for loss and risk",
+      "latex_label": "main-kraus-identities",
+      "target": "../science/paper/section-03.md#equation-9",
+      "aliases": [
+        "main-kraus-identities"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "theorem",
+      "number": "1",
+      "title": "Sharp linear robustness",
+      "latex_label": "thm:robustness",
+      "target": "../science/paper/section-03.md#theorem-1",
+      "aliases": [
+        "thm:robustness"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "10",
+      "title": "Sharp linear loss-to-risk coefficient",
+      "latex_label": "main-optimal-coefficient",
+      "target": "../science/paper/section-03.md#equation-10",
+      "aliases": [
+        "main-optimal-coefficient"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "11",
+      "title": "Physical channel from a chosen error operator",
+      "latex_label": "main-general-witness",
+      "target": "../science/paper/section-03.md#equation-11",
+      "aliases": [
+        "main-general-witness"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "12",
+      "title": "Leading survival loss and risk of the witness",
+      "latex_label": "main-witness-expansion",
+      "target": "../science/paper/section-03.md#equation-12",
+      "aliases": [
+        "main-witness-expansion"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "corollary",
+      "number": "1",
+      "title": "Robustness classification",
+      "latex_label": "cor:classification",
+      "target": "../science/paper/section-03.md#corollary-1",
+      "aliases": [
+        "cor:classification"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "equation",
+      "number": "13",
+      "title": "Square-root and linear regimes for identifying menus",
+      "latex_label": "main-trichotomy",
+      "target": "../science/paper/section-03.md#equation-13",
+      "aliases": [
+        "main-trichotomy"
+      ],
+      "pdf_page": 3,
+      "group": "III · The linear-versus-square-root transition"
+    },
+    {
+      "type": "section",
+      "number": "IV",
+      "title": "Probe design at fixed menu size",
+      "latex_label": "main-design",
+      "target": "../science/paper/section-04.md#section-iv",
+      "aliases": [
+        "main-design"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "equation",
+      "number": "14",
+      "title": "Equiangular tight frame conditions",
+      "latex_label": "main-etf",
+      "target": "../science/paper/section-04.md#equation-14",
+      "aliases": [
+        "main-etf"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "equation",
+      "number": "15",
+      "title": "Projective two-design condition",
+      "latex_label": "main-two-design",
+      "target": "../science/paper/section-04.md#equation-15",
+      "aliases": [
+        "main-two-design"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "theorem",
+      "number": "2",
+      "title": "Optimal gap at fixed support size",
+      "latex_label": "thm:design",
+      "target": "../science/paper/section-04.md#theorem-2",
+      "aliases": [
+        "thm:design"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "equation",
+      "number": "16",
+      "title": "Variance-gap bound at fixed support size",
+      "latex_label": "main-support-bound",
+      "target": "../science/paper/section-04.md#equation-16",
+      "aliases": [
+        "main-support-bound"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "equation",
+      "number": "17",
+      "title": "Absolute bounds on the variance gap and robustness coefficient",
+      "latex_label": "main-absolute-bound",
+      "target": "../science/paper/section-04.md#equation-17",
+      "aliases": [
+        "main-absolute-bound"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "equation",
+      "number": "18",
+      "title": "Bound from the support and mean state",
+      "latex_label": "main-design-rank-bound",
+      "target": "../science/paper/section-04.md#equation-18",
+      "aliases": [
+        "main-design-rank-bound"
+      ],
+      "pdf_page": 4,
+      "group": "IV · Probe design at fixed menu size"
+    },
+    {
+      "type": "section",
+      "number": "V",
+      "title": "How a noise promise changes the survival signal",
+      "latex_label": "main-unitality",
+      "target": "../science/paper/section-05.md#section-v",
+      "aliases": [
+        "main-unitality"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "equation",
+      "number": "19",
+      "title": "Quantitative deviation from unitality",
+      "latex_label": "main-nonunitality",
+      "target": "../science/paper/section-05.md#equation-19",
+      "aliases": [
+        "main-nonunitality"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "proposition",
+      "number": "1",
+      "title": "Sharp robustness under a noise promise",
+      "latex_label": "prop:noise",
+      "target": "../science/paper/section-05.md#proposition-1",
+      "aliases": [
+        "prop:noise"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "equation",
+      "number": "20",
+      "title": "Sharp bound for unital channels",
+      "latex_label": "main-unital-bound",
+      "target": "../science/paper/section-05.md#equation-20",
+      "aliases": [
+        "main-unital-bound"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "equation",
+      "number": "21",
+      "title": "Sharp joint loss and nonunitality frontier",
+      "latex_label": "main-budget-frontier",
+      "target": "../science/paper/section-05.md#equation-21",
+      "aliases": [
+        "main-budget-frontier"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "equation",
+      "number": "22",
+      "title": "Risk bound in terms of probe loss and nonunitality",
+      "latex_label": "main-budget-bound",
+      "target": "../science/paper/section-05.md#equation-22",
+      "aliases": [
+        "main-budget-bound"
+      ],
+      "pdf_page": 5,
+      "group": "V · How a noise promise changes the survival signal"
+    },
+    {
+      "type": "section",
+      "number": "VI",
+      "title": "Optimal call counts for a fixed menu",
+      "latex_label": "main-certification",
+      "target": "../science/paper/section-06.md#section-vi",
+      "aliases": [
+        "main-certification"
+      ],
+      "pdf_page": 5,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "23",
+      "title": "Variance gap optimized over sampling weights",
+      "latex_label": "main-optimized-gap",
+      "target": "../science/paper/section-06.md#equation-23",
+      "aliases": [
+        "main-optimized-gap"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "theorem",
+      "number": "3",
+      "title": "Optimal leading certification cost",
+      "latex_label": "thm:certification",
+      "target": "../science/paper/section-06.md#theorem-3",
+      "aliases": [
+        "thm:certification"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "24",
+      "title": "Optimal leading call count at fixed dimension and menu",
+      "latex_label": "main-certification-coefficient",
+      "target": "../science/paper/section-06.md#equation-24",
+      "aliases": [
+        "main-certification-coefficient"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "subsection",
+      "number": "VI A",
+      "title": "Sampling weights and a common hard channel",
+      "latex_label": null,
+      "target": "../science/paper/section-06.md#heading-vi-a",
+      "aliases": [],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "25",
+      "title": "Worst-case call bound for ideal target-output tests",
+      "latex_label": "main-cert-upper",
+      "target": "../science/paper/section-06.md#equation-25",
+      "aliases": [
+        "main-cert-upper"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "26",
+      "title": "Fixed-menu minimax identity",
+      "latex_label": "main-minimax",
+      "target": "../science/paper/section-06.md#equation-26",
+      "aliases": [
+        "main-minimax"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "27",
+      "title": "Common hard multi-Kraus channel",
+      "latex_label": "main-multi-kraus",
+      "target": "../science/paper/section-06.md#equation-27",
+      "aliases": [
+        "main-multi-kraus"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "28",
+      "title": "Per-probe loss bound for the common hard channel",
+      "latex_label": "main-adversary-bound",
+      "target": "../science/paper/section-06.md#equation-28",
+      "aliases": [
+        "main-adversary-bound"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "subsection",
+      "number": "VI B",
+      "title": "The fidelity bound for adaptive protocols",
+      "latex_label": null,
+      "target": "../science/paper/section-06.md#heading-vi-b",
+      "aliases": [],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "29",
+      "title": "Squared fidelity lower bound over adaptive calls",
+      "latex_label": "main-adaptive-fidelity",
+      "target": "../science/paper/section-06.md#equation-29",
+      "aliases": [
+        "main-adaptive-fidelity"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "30",
+      "title": "Root fidelity under one adaptive call with classical probe labels",
+      "latex_label": "main-block-fidelity",
+      "target": "../science/paper/section-06.md#equation-30",
+      "aliases": [
+        "main-block-fidelity"
+      ],
+      "pdf_page": 6,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "equation",
+      "number": "31",
+      "title": "Call-count lower bound from testing fidelity",
+      "latex_label": "main-fidelity-call-bound",
+      "target": "../science/paper/section-06.md#equation-31",
+      "aliases": [
+        "main-fidelity-call-bound"
+      ],
+      "pdf_page": 7,
+      "group": "VI · Optimal call counts for a fixed menu"
+    },
+    {
+      "type": "section",
+      "number": "VII",
+      "title": "Two versus three global probes for independent qubits",
+      "latex_label": "main-product",
+      "target": "../science/paper/section-07.md#section-vii",
+      "aliases": [
+        "main-product"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "32",
+      "title": "Product target and independent-channel promise",
+      "latex_label": "main-product-promise",
+      "target": "../science/paper/section-07.md#equation-32",
+      "aliases": [
+        "main-product-promise"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "theorem",
+      "number": "4",
+      "title": "Certification of independent qubits",
+      "latex_label": "thm:product",
+      "target": "../science/paper/section-07.md#theorem-4",
+      "aliases": [
+        "thm:product"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "33",
+      "title": "Two- and three-probe call-count orders uniform in register size",
+      "latex_label": "main-product-sample-laws",
+      "target": "../science/paper/section-07.md#equation-33",
+      "aliases": [
+        "main-product-sample-laws"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "34",
+      "title": "Sharp global three-probe loss-to-risk bound",
+      "latex_label": "main-product-coefficient",
+      "target": "../science/paper/section-07.md#equation-34",
+      "aliases": [
+        "main-product-coefficient"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "35",
+      "title": "Exact three-probe call-count asymptotic at fixed n",
+      "latex_label": "main-product-leading",
+      "target": "../science/paper/section-07.md#equation-35",
+      "aliases": [
+        "main-product-leading"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "36",
+      "title": "Product identities for risk and probe loss",
+      "latex_label": "main-product-identities",
+      "target": "../science/paper/section-07.md#equation-36",
+      "aliases": [
+        "main-product-identities"
+      ],
+      "pdf_page": 7,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "37",
+      "title": "Local infidelity calibration for the two-probe hard channel",
+      "latex_label": "main-product-calibration",
+      "target": "../science/paper/section-07.md#equation-37",
+      "aliases": [
+        "main-product-calibration"
+      ],
+      "pdf_page": 8,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "38",
+      "title": "Upper bound on hard-channel survival loss at scale δ²/n",
+      "latex_label": "main-product-hardness",
+      "target": "../science/paper/section-07.md#equation-38",
+      "aliases": [
+        "main-product-hardness"
+      ],
+      "pdf_page": 8,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "equation",
+      "number": "39",
+      "title": "Exact product bound for three probes",
+      "latex_label": "main-product-inequality",
+      "target": "../science/paper/section-07.md#equation-39",
+      "aliases": [
+        "main-product-inequality"
+      ],
+      "pdf_page": 8,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "table",
+      "number": "I",
+      "title": "Finite call bounds for independent qubit channels",
+      "latex_label": "main-table-certification",
+      "target": "../science/paper/section-07.md#table-1",
+      "aliases": [
+        "main-table-certification"
+      ],
+      "pdf_page": 8,
+      "group": "VII · Two versus three global probes for independent qubits"
+    },
+    {
+      "type": "section",
+      "number": "VIII",
+      "title": "Statistical precision and resources beyond gate calls",
+      "latex_label": "main-discussion",
+      "target": "../science/paper/section-08.md#section-viii",
+      "aliases": [
+        "main-discussion"
+      ],
+      "pdf_page": 8,
+      "group": "VIII · Statistical precision and resources beyond gate calls"
+    },
+    {
+      "type": "equation",
+      "number": "40",
+      "title": "Call bound with a shrinking acceptance tolerance",
+      "latex_label": "main-shrinking-tolerance",
+      "target": "../science/paper/section-08.md#equation-40",
+      "aliases": [
+        "main-shrinking-tolerance"
+      ],
+      "pdf_page": 8,
+      "group": "VIII · Statistical precision and resources beyond gate calls"
+    },
+    {
+      "type": "equation",
+      "number": "41",
+      "title": "Call-count lower bound around a fixed noisy baseline",
+      "latex_label": "main-noisy-baseline",
+      "target": "../science/paper/section-08.md#equation-41",
+      "aliases": [
+        "main-noisy-baseline"
+      ],
+      "pdf_page": 9,
+      "group": "VIII · Statistical precision and resources beyond gate calls"
+    },
+    {
+      "type": "section",
+      "number": "IX",
+      "title": "Conclusion",
+      "latex_label": "main-conclusion",
+      "target": "../science/paper/section-09.md#section-ix",
+      "aliases": [
+        "main-conclusion"
+      ],
+      "pdf_page": 9,
+      "group": "IX · Conclusion"
+    },
+    {
+      "type": "acknowledgments",
+      "number": null,
+      "title": "Acknowledgments",
+      "latex_label": null,
+      "target": "../science/paper/section-09.md#acknowledgments",
+      "aliases": [],
+      "pdf_page": 9,
+      "group": "IX · Conclusion"
+    },
+    {
+      "type": "disclosure",
+      "number": null,
+      "title": "Use of artificial intelligence",
+      "latex_label": null,
+      "target": "../science/paper/section-09.md#use-of-artificial-intelligence",
+      "aliases": [],
+      "pdf_page": 9,
+      "group": "IX · Conclusion"
+    },
+    {
+      "type": "availability",
+      "number": null,
+      "title": "Data availability",
+      "latex_label": null,
+      "target": "../science/paper/section-09.md#data-availability",
+      "aliases": [],
+      "pdf_page": 9,
+      "group": "IX · Conclusion"
+    },
+    {
+      "type": "appendix",
+      "number": "A",
+      "title": "Operator geometry and sharp robustness",
+      "latex_label": "app-robustness",
+      "target": "../science/paper/appendix-a.md#appendix-a",
+      "aliases": [
+        "app-robustness"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 1",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-two-exact-kraus-identities",
+      "target": "../science/paper/appendix-a.md#heading-a-1",
+      "aliases": [
+        "app-robustness-two-exact-kraus-identities"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A1",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-1",
+      "target": "../science/paper/appendix-a.md#equation-a-1",
+      "aliases": [
+        "app-robustness-eq-1"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A2",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-2",
+      "target": "../science/paper/appendix-a.md#equation-a-2",
+      "aliases": [
+        "app-robustness-eq-2"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A3",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-3",
+      "target": "../science/paper/appendix-a.md#equation-a-3",
+      "aliases": [
+        "app-robustness-eq-3"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A4",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-4",
+      "target": "../science/paper/appendix-a.md#equation-a-4",
+      "aliases": [
+        "app-robustness-eq-4"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A5",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-5",
+      "target": "../science/paper/appendix-a.md#equation-a-5",
+      "aliases": [
+        "app-robustness-eq-5"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A6",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-6",
+      "target": "../science/paper/appendix-a.md#equation-a-6",
+      "aliases": [
+        "app-robustness-eq-6"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A7",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-7",
+      "target": "../science/paper/appendix-a.md#equation-a-7",
+      "aliases": [
+        "app-robustness-eq-7"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A8",
+      "title": "Two exact Kraus identities",
+      "latex_label": "app-robustness-eq-8",
+      "target": "../science/paper/appendix-a.md#equation-a-8",
+      "aliases": [
+        "app-robustness-eq-8"
+      ],
+      "pdf_page": 10,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 2",
+      "title": "Proof of Theorem 1",
+      "latex_label": "app-robustness-the-linear-robustness-theorem",
+      "target": "../science/paper/appendix-a.md#heading-a-2",
+      "aliases": [
+        "app-robustness-the-linear-robustness-theorem"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A9",
+      "title": "Proof of Theorem 1",
+      "latex_label": "app-robustness-eq-9",
+      "target": "../science/paper/appendix-a.md#equation-a-9",
+      "aliases": [
+        "app-robustness-eq-9"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A10",
+      "title": "Proof of Theorem 1",
+      "latex_label": "app-robustness-eq-10",
+      "target": "../science/paper/appendix-a.md#equation-a-10",
+      "aliases": [
+        "app-robustness-eq-10"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A11",
+      "title": "Proof of Theorem 1",
+      "latex_label": "app-robustness-eq-11",
+      "target": "../science/paper/appendix-a.md#equation-a-11",
+      "aliases": [
+        "app-robustness-eq-11"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsubsection",
+      "number": "A 2 a",
+      "title": "Proof of the upper bound",
+      "latex_label": "app-robustness-proof-of-the-upper-bound",
+      "target": "../science/paper/appendix-a.md#heading-a-2-a",
+      "aliases": [
+        "app-robustness-proof-of-the-upper-bound"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A12",
+      "title": "Proof of the upper bound",
+      "latex_label": "app-robustness-eq-12",
+      "target": "../science/paper/appendix-a.md#equation-a-12",
+      "aliases": [
+        "app-robustness-eq-12"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsubsection",
+      "number": "A 2 b",
+      "title": "A physical family that tests necessity and sharpness",
+      "latex_label": "app-robustness-a-physical-family-that-tests-necessity-and-sharpness",
+      "target": "../science/paper/appendix-a.md#heading-a-2-b",
+      "aliases": [
+        "app-robustness-a-physical-family-that-tests-necessity-and-sharpness"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A13",
+      "title": "A physical family that tests necessity and sharpness",
+      "latex_label": "app-robustness-eq-13",
+      "target": "../science/paper/appendix-a.md#equation-a-13",
+      "aliases": [
+        "app-robustness-eq-13"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A14",
+      "title": "A physical family that tests necessity and sharpness",
+      "latex_label": "app-robustness-eq-14",
+      "target": "../science/paper/appendix-a.md#equation-a-14",
+      "aliases": [
+        "app-robustness-eq-14"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A15",
+      "title": "A physical family that tests necessity and sharpness",
+      "latex_label": "app-robustness-eq-15",
+      "target": "../science/paper/appendix-a.md#equation-a-15",
+      "aliases": [
+        "app-robustness-eq-15"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A16",
+      "title": "A physical family that tests necessity and sharpness",
+      "latex_label": "app-robustness-eq-16",
+      "target": "../science/paper/appendix-a.md#equation-a-16",
+      "aliases": [
+        "app-robustness-eq-16"
+      ],
+      "pdf_page": 11,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsubsection",
+      "number": "A 2 c",
+      "title": "Leading slope of the worst-case loss curve",
+      "latex_label": "app-robustness-what-the-optimal-coefficient-does-and-does-not-determine",
+      "target": "../science/paper/appendix-a.md#heading-a-2-c",
+      "aliases": [
+        "app-robustness-what-the-optimal-coefficient-does-and-does-not-determine"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A17",
+      "title": "Leading slope of the worst-case loss curve",
+      "latex_label": "app-robustness-eq-17",
+      "target": "../science/paper/appendix-a.md#equation-a-17",
+      "aliases": [
+        "app-robustness-eq-17"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A18",
+      "title": "Leading slope of the worst-case loss curve",
+      "latex_label": "app-robustness-eq-18",
+      "target": "../science/paper/appendix-a.md#equation-a-18",
+      "aliases": [
+        "app-robustness-eq-18"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 3",
+      "title": "Exact identification",
+      "latex_label": "app-robustness-exact-identification",
+      "target": "../science/paper/appendix-a.md#heading-a-3",
+      "aliases": [
+        "app-robustness-exact-identification"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A19",
+      "title": "Exact identification",
+      "latex_label": "app-robustness-eq-19",
+      "target": "../science/paper/appendix-a.md#equation-a-19",
+      "aliases": [
+        "app-robustness-eq-19"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 4",
+      "title": "Square-root upper bound for identifying ensembles",
+      "latex_label": "app-robustness-imported-square-root-upper-bound",
+      "target": "../science/paper/appendix-a.md#heading-a-4",
+      "aliases": [
+        "app-robustness-imported-square-root-upper-bound"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A20",
+      "title": "Square-root upper bound for identifying ensembles",
+      "latex_label": "app-robustness-eq-20",
+      "target": "../science/paper/appendix-a.md#equation-a-20",
+      "aliases": [
+        "app-robustness-eq-20"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A21",
+      "title": "Square-root upper bound for identifying ensembles",
+      "latex_label": "app-robustness-eq-21",
+      "target": "../science/paper/appendix-a.md#equation-a-21",
+      "aliases": [
+        "app-robustness-eq-21"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A22",
+      "title": "Square-root upper bound for identifying ensembles",
+      "latex_label": "app-robustness-eq-22",
+      "target": "../science/paper/appendix-a.md#equation-a-22",
+      "aliases": [
+        "app-robustness-eq-22"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A23",
+      "title": "Square-root upper bound for identifying ensembles",
+      "latex_label": "app-robustness-eq-23",
+      "target": "../science/paper/appendix-a.md#equation-a-23",
+      "aliases": [
+        "app-robustness-eq-23"
+      ],
+      "pdf_page": 12,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 5",
+      "title": "Proof of Corollary 1",
+      "latex_label": "app-robustness-the-sharp-robustness-trichotomy",
+      "target": "../science/paper/appendix-a.md#heading-a-5",
+      "aliases": [
+        "app-robustness-the-sharp-robustness-trichotomy"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A24",
+      "title": "Proof of Corollary 1",
+      "latex_label": "app-robustness-eq-24",
+      "target": "../science/paper/appendix-a.md#equation-a-24",
+      "aliases": [
+        "app-robustness-eq-24"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A25",
+      "title": "Proof of Corollary 1",
+      "latex_label": "app-robustness-eq-25",
+      "target": "../science/paper/appendix-a.md#equation-a-25",
+      "aliases": [
+        "app-robustness-eq-25"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A26",
+      "title": "Proof of Corollary 1",
+      "latex_label": "app-robustness-eq-26",
+      "target": "../science/paper/appendix-a.md#equation-a-26",
+      "aliases": [
+        "app-robustness-eq-26"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "subsection",
+      "number": "A 6",
+      "title": "First-order cancellation of survival loss",
+      "latex_label": "app-robustness-first-order-invisibility-is-a-statement-about-the-loss",
+      "target": "../science/paper/appendix-a.md#heading-a-6",
+      "aliases": [
+        "app-robustness-first-order-invisibility-is-a-statement-about-the-loss"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A27",
+      "title": "First-order cancellation of survival loss",
+      "latex_label": "app-robustness-eq-27",
+      "target": "../science/paper/appendix-a.md#equation-a-27",
+      "aliases": [
+        "app-robustness-eq-27"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "equation",
+      "number": "A28",
+      "title": "First-order cancellation of survival loss",
+      "latex_label": "app-robustness-eq-28",
+      "target": "../science/paper/appendix-a.md#equation-a-28",
+      "aliases": [
+        "app-robustness-eq-28"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix A · Operator geometry and sharp robustness"
+    },
+    {
+      "type": "appendix",
+      "number": "B",
+      "title": "Probe geometry, exact witnesses, and sampling weights",
+      "latex_label": "app-probe-geometry",
+      "target": "../science/paper/appendix-b.md#appendix-b",
+      "aliases": [
+        "app-probe-geometry"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsection",
+      "number": "B 1",
+      "title": "A coordinate-support criterion",
+      "latex_label": "app-probe-geometry-a-coordinate-support-criterion",
+      "target": "../science/paper/appendix-b.md#heading-b-1",
+      "aliases": [
+        "app-probe-geometry-a-coordinate-support-criterion"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B1",
+      "title": "A coordinate-support criterion",
+      "latex_label": "app-probe-geometry-eq-1",
+      "target": "../science/paper/appendix-b.md#equation-b-1",
+      "aliases": [
+        "app-probe-geometry-eq-1"
+      ],
+      "pdf_page": 13,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B2",
+      "title": "A coordinate-support criterion",
+      "latex_label": "app-probe-geometry-eq-2",
+      "target": "../science/paper/appendix-b.md#equation-b-2",
+      "aliases": [
+        "app-probe-geometry-eq-2"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B3",
+      "title": "A coordinate-support criterion",
+      "latex_label": "app-probe-geometry-eq-3",
+      "target": "../science/paper/appendix-b.md#equation-b-3",
+      "aliases": [
+        "app-probe-geometry-eq-3"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B4",
+      "title": "A coordinate-support criterion",
+      "latex_label": "app-probe-geometry-eq-4",
+      "target": "../science/paper/appendix-b.md#equation-b-4",
+      "aliases": [
+        "app-probe-geometry-eq-4"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsubsection",
+      "number": "B 1 a",
+      "title": "The two connectivity conditions",
+      "latex_label": "app-probe-geometry-the-two-connectivity-conditions",
+      "target": "../science/paper/appendix-b.md#heading-b-1-a",
+      "aliases": [
+        "app-probe-geometry-the-two-connectivity-conditions"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "table",
+      "number": null,
+      "title": "Connectivity criteria for exact identification and linear robustness",
+      "latex_label": null,
+      "target": "../science/paper/appendix-b.md#table-b-1",
+      "aliases": [],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsection",
+      "number": "B 2",
+      "title": "An exact qubit example",
+      "latex_label": "app-probe-geometry-an-exact-qubit-example",
+      "target": "../science/paper/appendix-b.md#heading-b-2",
+      "aliases": [
+        "app-probe-geometry-an-exact-qubit-example"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B5",
+      "title": "An exact qubit example",
+      "latex_label": "app-probe-geometry-eq-5",
+      "target": "../science/paper/appendix-b.md#equation-b-5",
+      "aliases": [
+        "app-probe-geometry-eq-5"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B6",
+      "title": "An exact qubit example",
+      "latex_label": "app-probe-geometry-eq-6",
+      "target": "../science/paper/appendix-b.md#equation-b-6",
+      "aliases": [
+        "app-probe-geometry-eq-6"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B7",
+      "title": "An exact qubit example",
+      "latex_label": "app-probe-geometry-eq-7",
+      "target": "../science/paper/appendix-b.md#equation-b-7",
+      "aliases": [
+        "app-probe-geometry-eq-7"
+      ],
+      "pdf_page": 14,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B8",
+      "title": "An exact qubit example",
+      "latex_label": "app-probe-geometry-eq-8",
+      "target": "../science/paper/appendix-b.md#equation-b-8",
+      "aliases": [
+        "app-probe-geometry-eq-8"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsubsection",
+      "number": "B 2 a",
+      "title": "Computing the gaps",
+      "latex_label": "app-probe-geometry-computing-the-gaps",
+      "target": "../science/paper/appendix-b.md#heading-b-2-a",
+      "aliases": [
+        "app-probe-geometry-computing-the-gaps"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B9",
+      "title": "Computing the gaps",
+      "latex_label": "app-probe-geometry-eq-9",
+      "target": "../science/paper/appendix-b.md#equation-b-9",
+      "aliases": [
+        "app-probe-geometry-eq-9"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B10",
+      "title": "Computing the gaps",
+      "latex_label": "app-probe-geometry-eq-10",
+      "target": "../science/paper/appendix-b.md#equation-b-10",
+      "aliases": [
+        "app-probe-geometry-eq-10"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B11",
+      "title": "Computing the gaps",
+      "latex_label": "app-probe-geometry-eq-11",
+      "target": "../science/paper/appendix-b.md#equation-b-11",
+      "aliases": [
+        "app-probe-geometry-eq-11"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsection",
+      "number": "B 3",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-a-minimal-identifying-family-in-arbitrary-dimension",
+      "target": "../science/paper/appendix-b.md#heading-b-3",
+      "aliases": [
+        "app-probe-geometry-a-minimal-identifying-family-in-arbitrary-dimension"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B12",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-12",
+      "target": "../science/paper/appendix-b.md#equation-b-12",
+      "aliases": [
+        "app-probe-geometry-eq-12"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B13",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-13",
+      "target": "../science/paper/appendix-b.md#equation-b-13",
+      "aliases": [
+        "app-probe-geometry-eq-13"
+      ],
+      "pdf_page": 15,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B14",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-14",
+      "target": "../science/paper/appendix-b.md#equation-b-14",
+      "aliases": [
+        "app-probe-geometry-eq-14"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B15",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-15",
+      "target": "../science/paper/appendix-b.md#equation-b-15",
+      "aliases": [
+        "app-probe-geometry-eq-15"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B16",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-16",
+      "target": "../science/paper/appendix-b.md#equation-b-16",
+      "aliases": [
+        "app-probe-geometry-eq-16"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B17",
+      "title": "A minimal identifying family in arbitrary dimension",
+      "latex_label": "app-probe-geometry-eq-17",
+      "target": "../science/paper/appendix-b.md#equation-b-17",
+      "aliases": [
+        "app-probe-geometry-eq-17"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsection",
+      "number": "B 4",
+      "title": "The full basis plus one uniform ray",
+      "latex_label": "app-probe-geometry-the-full-basis-plus-one-uniform-ray",
+      "target": "../science/paper/appendix-b.md#heading-b-4",
+      "aliases": [
+        "app-probe-geometry-the-full-basis-plus-one-uniform-ray"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B18",
+      "title": "The full basis plus one uniform ray",
+      "latex_label": "app-probe-geometry-eq-18",
+      "target": "../science/paper/appendix-b.md#equation-b-18",
+      "aliases": [
+        "app-probe-geometry-eq-18"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B19",
+      "title": "The full basis plus one uniform ray",
+      "latex_label": "app-probe-geometry-eq-19",
+      "target": "../science/paper/appendix-b.md#equation-b-19",
+      "aliases": [
+        "app-probe-geometry-eq-19"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsubsection",
+      "number": "B 4 a",
+      "title": "Spectrum",
+      "latex_label": "app-probe-geometry-spectrum",
+      "target": "../science/paper/appendix-b.md#heading-b-4-a",
+      "aliases": [
+        "app-probe-geometry-spectrum"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B20",
+      "title": "Spectrum",
+      "latex_label": "app-probe-geometry-eq-20",
+      "target": "../science/paper/appendix-b.md#equation-b-20",
+      "aliases": [
+        "app-probe-geometry-eq-20"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B21",
+      "title": "Spectrum",
+      "latex_label": "app-probe-geometry-eq-21",
+      "target": "../science/paper/appendix-b.md#equation-b-21",
+      "aliases": [
+        "app-probe-geometry-eq-21"
+      ],
+      "pdf_page": 16,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "table",
+      "number": null,
+      "title": "Spectrum of the full basis and one uniform ray",
+      "latex_label": null,
+      "target": "../science/paper/appendix-b.md#table-b-2",
+      "aliases": [],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B22",
+      "title": "Spectrum",
+      "latex_label": "app-probe-geometry-eq-22",
+      "target": "../science/paper/appendix-b.md#equation-b-22",
+      "aliases": [
+        "app-probe-geometry-eq-22"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsubsection",
+      "number": "B 4 b",
+      "title": "Optimizing all sampling weights",
+      "latex_label": "app-probe-geometry-optimizing-all-sampling-weights",
+      "target": "../science/paper/appendix-b.md#heading-b-4-b",
+      "aliases": [
+        "app-probe-geometry-optimizing-all-sampling-weights"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B23",
+      "title": "Optimizing all sampling weights",
+      "latex_label": "app-probe-geometry-eq-23",
+      "target": "../science/paper/appendix-b.md#equation-b-23",
+      "aliases": [
+        "app-probe-geometry-eq-23"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B24",
+      "title": "Optimizing all sampling weights",
+      "latex_label": "app-probe-geometry-eq-24",
+      "target": "../science/paper/appendix-b.md#equation-b-24",
+      "aliases": [
+        "app-probe-geometry-eq-24"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "equation",
+      "number": "B25",
+      "title": "Optimizing all sampling weights",
+      "latex_label": "app-probe-geometry-eq-25",
+      "target": "../science/paper/appendix-b.md#equation-b-25",
+      "aliases": [
+        "app-probe-geometry-eq-25"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "subsection",
+      "number": "B 5",
+      "title": "Preparation and sampling resources",
+      "latex_label": "app-probe-geometry-preparation-and-sampling-resources",
+      "target": "../science/paper/appendix-b.md#heading-b-5",
+      "aliases": [
+        "app-probe-geometry-preparation-and-sampling-resources"
+      ],
+      "pdf_page": 17,
+      "group": "Appendix B · Probe geometry, exact witnesses, and sampling weights"
+    },
+    {
+      "type": "appendix",
+      "number": "C",
+      "title": "Optimal support bound for arbitrary weighted ensembles",
+      "latex_label": "app-optimal-design",
+      "target": "../science/paper/appendix-c.md#appendix-c",
+      "aliases": [
+        "app-optimal-design"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 1",
+      "title": "Notation for the proof",
+      "latex_label": "app-optimal-design-notation-and-statement",
+      "target": "../science/paper/appendix-c.md#heading-c-1",
+      "aliases": [
+        "app-optimal-design-notation-and-statement"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C1",
+      "title": "Notation for the proof",
+      "latex_label": "app-optimal-design-eq-1",
+      "target": "../science/paper/appendix-c.md#equation-c-1",
+      "aliases": [
+        "app-optimal-design-eq-1"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C2",
+      "title": "Notation for the proof",
+      "latex_label": "app-optimal-design-eq-2",
+      "target": "../science/paper/appendix-c.md#equation-c-2",
+      "aliases": [
+        "app-optimal-design-eq-2"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C3",
+      "title": "Notation for the proof",
+      "latex_label": "app-optimal-design-eq-3",
+      "target": "../science/paper/appendix-c.md#equation-c-3",
+      "aliases": [
+        "app-optimal-design-eq-3"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C4",
+      "title": "Notation for the proof",
+      "latex_label": "app-optimal-design-eq-6",
+      "target": "../science/paper/appendix-c.md#equation-c-4",
+      "aliases": [
+        "app-optimal-design-eq-6"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 2",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-operator-representation",
+      "target": "../science/paper/appendix-c.md#heading-c-2",
+      "aliases": [
+        "app-optimal-design-operator-representation"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C5",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-eq-7",
+      "target": "../science/paper/appendix-c.md#equation-c-5",
+      "aliases": [
+        "app-optimal-design-eq-7"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C6",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-eq-8",
+      "target": "../science/paper/appendix-c.md#equation-c-6",
+      "aliases": [
+        "app-optimal-design-eq-8"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C7",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-eq-9",
+      "target": "../science/paper/appendix-c.md#equation-c-7",
+      "aliases": [
+        "app-optimal-design-eq-9"
+      ],
+      "pdf_page": 18,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C8",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-eq-10",
+      "target": "../science/paper/appendix-c.md#equation-c-8",
+      "aliases": [
+        "app-optimal-design-eq-10"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C9",
+      "title": "Operator representation",
+      "latex_label": "app-optimal-design-eq-11",
+      "target": "../science/paper/appendix-c.md#equation-c-9",
+      "aliases": [
+        "app-optimal-design-eq-11"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 3",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-bound-without-a-balance-assumption",
+      "target": "../science/paper/appendix-c.md#heading-c-3",
+      "aliases": [
+        "app-optimal-design-bound-without-a-balance-assumption"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C10",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-12",
+      "target": "../science/paper/appendix-c.md#equation-c-10",
+      "aliases": [
+        "app-optimal-design-eq-12"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C11",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-13",
+      "target": "../science/paper/appendix-c.md#equation-c-11",
+      "aliases": [
+        "app-optimal-design-eq-13"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C12",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-14",
+      "target": "../science/paper/appendix-c.md#equation-c-12",
+      "aliases": [
+        "app-optimal-design-eq-14"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C13",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-15",
+      "target": "../science/paper/appendix-c.md#equation-c-13",
+      "aliases": [
+        "app-optimal-design-eq-15"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C14",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-16",
+      "target": "../science/paper/appendix-c.md#equation-c-14",
+      "aliases": [
+        "app-optimal-design-eq-16"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C15",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-17",
+      "target": "../science/paper/appendix-c.md#equation-c-15",
+      "aliases": [
+        "app-optimal-design-eq-17"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C16",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-18",
+      "target": "../science/paper/appendix-c.md#equation-c-16",
+      "aliases": [
+        "app-optimal-design-eq-18"
+      ],
+      "pdf_page": 19,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C17",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-19",
+      "target": "../science/paper/appendix-c.md#equation-c-17",
+      "aliases": [
+        "app-optimal-design-eq-19"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C18",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-20",
+      "target": "../science/paper/appendix-c.md#equation-c-18",
+      "aliases": [
+        "app-optimal-design-eq-20"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C19",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-21",
+      "target": "../science/paper/appendix-c.md#equation-c-19",
+      "aliases": [
+        "app-optimal-design-eq-21"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C20",
+      "title": "Support bound for general mean states",
+      "latex_label": "app-optimal-design-eq-22",
+      "target": "../science/paper/appendix-c.md#equation-c-20",
+      "aliases": [
+        "app-optimal-design-eq-22"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 4",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-equality-and-the-potentially-singular-endpoint",
+      "target": "../science/paper/appendix-c.md#heading-c-4",
+      "aliases": [
+        "app-optimal-design-equality-and-the-potentially-singular-endpoint"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C21",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-23",
+      "target": "../science/paper/appendix-c.md#equation-c-21",
+      "aliases": [
+        "app-optimal-design-eq-23"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C22",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-24",
+      "target": "../science/paper/appendix-c.md#equation-c-22",
+      "aliases": [
+        "app-optimal-design-eq-24"
+      ],
+      "pdf_page": 20,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C23",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-25",
+      "target": "../science/paper/appendix-c.md#equation-c-23",
+      "aliases": [
+        "app-optimal-design-eq-25"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C24",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-26",
+      "target": "../science/paper/appendix-c.md#equation-c-24",
+      "aliases": [
+        "app-optimal-design-eq-26"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C25",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-27",
+      "target": "../science/paper/appendix-c.md#equation-c-25",
+      "aliases": [
+        "app-optimal-design-eq-27"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C26",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-28",
+      "target": "../science/paper/appendix-c.md#equation-c-26",
+      "aliases": [
+        "app-optimal-design-eq-28"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C27",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-29",
+      "target": "../science/paper/appendix-c.md#equation-c-27",
+      "aliases": [
+        "app-optimal-design-eq-29"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C28",
+      "title": "Equality and the potentially singular endpoint",
+      "latex_label": "app-optimal-design-eq-30",
+      "target": "../science/paper/appendix-c.md#equation-c-28",
+      "aliases": [
+        "app-optimal-design-eq-30"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 5",
+      "title": "Absolute optimum and projective designs",
+      "latex_label": "app-optimal-design-absolute-optimum-and-projective-designs",
+      "target": "../science/paper/appendix-c.md#heading-c-5",
+      "aliases": [
+        "app-optimal-design-absolute-optimum-and-projective-designs"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C29",
+      "title": "Absolute optimum and projective designs",
+      "latex_label": "app-optimal-design-eq-31",
+      "target": "../science/paper/appendix-c.md#equation-c-29",
+      "aliases": [
+        "app-optimal-design-eq-31"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C30",
+      "title": "Absolute optimum and projective designs",
+      "latex_label": "app-optimal-design-eq-32",
+      "target": "../science/paper/appendix-c.md#equation-c-30",
+      "aliases": [
+        "app-optimal-design-eq-32"
+      ],
+      "pdf_page": 21,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C31",
+      "title": "Absolute optimum and projective designs",
+      "latex_label": "app-optimal-design-eq-33",
+      "target": "../science/paper/appendix-c.md#equation-c-31",
+      "aliases": [
+        "app-optimal-design-eq-33"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C32",
+      "title": "Absolute optimum and projective designs",
+      "latex_label": "app-optimal-design-eq-34",
+      "target": "../science/paper/appendix-c.md#equation-c-32",
+      "aliases": [
+        "app-optimal-design-eq-34"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 6",
+      "title": "Optimizing weights on a prescribed menu",
+      "latex_label": "app-optimal-design-optimizing-weights-on-a-prescribed-menu",
+      "target": "../science/paper/appendix-c.md#heading-c-6",
+      "aliases": [
+        "app-optimal-design-optimizing-weights-on-a-prescribed-menu"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C33",
+      "title": "Optimizing weights on a prescribed menu",
+      "latex_label": "app-optimal-design-eq-35",
+      "target": "../science/paper/appendix-c.md#equation-c-33",
+      "aliases": [
+        "app-optimal-design-eq-35"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "subsection",
+      "number": "C 7",
+      "title": "Consequences and known attaining constructions",
+      "latex_label": "app-optimal-design-consequences-and-known-attaining-constructions",
+      "target": "../science/paper/appendix-c.md#heading-c-7",
+      "aliases": [
+        "app-optimal-design-consequences-and-known-attaining-constructions"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C34",
+      "title": "Consequences and known attaining constructions",
+      "latex_label": "app-optimal-design-eq-36",
+      "target": "../science/paper/appendix-c.md#equation-c-34",
+      "aliases": [
+        "app-optimal-design-eq-36"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "equation",
+      "number": "C35",
+      "title": "Consequences and known attaining constructions",
+      "latex_label": "app-optimal-design-eq-simplex",
+      "target": "../science/paper/appendix-c.md#equation-c-35",
+      "aliases": [
+        "app-optimal-design-eq-simplex"
+      ],
+      "pdf_page": 22,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "table",
+      "number": null,
+      "title": "Probe support, variance gap and robustness coefficient by ensemble",
+      "latex_label": null,
+      "target": "../science/paper/appendix-c.md#table-c-1",
+      "aliases": [],
+      "pdf_page": 23,
+      "group": "Appendix C · Optimal support bound for arbitrary weighted ensembles"
+    },
+    {
+      "type": "appendix",
+      "number": "D",
+      "title": "Unitality and the nonunitality frontier",
+      "latex_label": "app-nonunitality",
+      "target": "../science/paper/appendix-d.md#appendix-d",
+      "aliases": [
+        "app-nonunitality"
+      ],
+      "pdf_page": 23,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsection",
+      "number": "D 1",
+      "title": "The commutator form",
+      "latex_label": "app-nonunitality-the-commutator-form",
+      "target": "../science/paper/appendix-d.md#heading-d-1",
+      "aliases": [
+        "app-nonunitality-the-commutator-form"
+      ],
+      "pdf_page": 23,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D1",
+      "title": "The commutator form",
+      "latex_label": "app-nonunitality-eq-1",
+      "target": "../science/paper/appendix-d.md#equation-d-1",
+      "aliases": [
+        "app-nonunitality-eq-1"
+      ],
+      "pdf_page": 23,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D2",
+      "title": "The commutator form",
+      "latex_label": "app-nonunitality-eq-2",
+      "target": "../science/paper/appendix-d.md#equation-d-2",
+      "aliases": [
+        "app-nonunitality-eq-2"
+      ],
+      "pdf_page": 23,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D3",
+      "title": "The commutator form",
+      "latex_label": "app-nonunitality-eq-3",
+      "target": "../science/paper/appendix-d.md#equation-d-3",
+      "aliases": [
+        "app-nonunitality-eq-3"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D4",
+      "title": "The commutator form",
+      "latex_label": "app-nonunitality-eq-4",
+      "target": "../science/paper/appendix-d.md#equation-d-4",
+      "aliases": [
+        "app-nonunitality-eq-4"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsection",
+      "number": "D 2",
+      "title": "The exact channel identity",
+      "latex_label": "app-nonunitality-the-exact-channel-identity",
+      "target": "../science/paper/appendix-d.md#heading-d-2",
+      "aliases": [
+        "app-nonunitality-the-exact-channel-identity"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D5",
+      "title": "The exact channel identity",
+      "latex_label": "app-nonunitality-eq-5",
+      "target": "../science/paper/appendix-d.md#equation-d-5",
+      "aliases": [
+        "app-nonunitality-eq-5"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D6",
+      "title": "The exact channel identity",
+      "latex_label": "app-nonunitality-eq-6",
+      "target": "../science/paper/appendix-d.md#equation-d-6",
+      "aliases": [
+        "app-nonunitality-eq-6"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsubsection",
+      "number": "D 2 a",
+      "title": "Sharpness within the unital class",
+      "latex_label": "app-nonunitality-sharpness-within-the-unital-class",
+      "target": "../science/paper/appendix-d.md#heading-d-2-a",
+      "aliases": [
+        "app-nonunitality-sharpness-within-the-unital-class"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D7",
+      "title": "Sharpness within the unital class",
+      "latex_label": "app-nonunitality-eq-7",
+      "target": "../science/paper/appendix-d.md#equation-d-7",
+      "aliases": [
+        "app-nonunitality-eq-7"
+      ],
+      "pdf_page": 24,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D8",
+      "title": "Sharpness within the unital class",
+      "latex_label": "app-nonunitality-eq-8",
+      "target": "../science/paper/appendix-d.md#equation-d-8",
+      "aliases": [
+        "app-nonunitality-eq-8"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsection",
+      "number": "D 3",
+      "title": "Quantitative deviation from unitality",
+      "latex_label": "app-nonunitality-quantitative-deviation-from-unitality",
+      "target": "../science/paper/appendix-d.md#heading-d-3",
+      "aliases": [
+        "app-nonunitality-quantitative-deviation-from-unitality"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D9",
+      "title": "Quantitative deviation from unitality",
+      "latex_label": "app-nonunitality-eq-9",
+      "target": "../science/paper/appendix-d.md#equation-d-9",
+      "aliases": [
+        "app-nonunitality-eq-9"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D10",
+      "title": "Quantitative deviation from unitality",
+      "latex_label": "app-nonunitality-eq-10",
+      "target": "../science/paper/appendix-d.md#equation-d-10",
+      "aliases": [
+        "app-nonunitality-eq-10"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D11",
+      "title": "Quantitative deviation from unitality",
+      "latex_label": "app-nonunitality-eq-11",
+      "target": "../science/paper/appendix-d.md#equation-d-11",
+      "aliases": [
+        "app-nonunitality-eq-11"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsection",
+      "number": "D 4",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-the-sharp-joint-error-frontier",
+      "target": "../science/paper/appendix-d.md#heading-d-4",
+      "aliases": [
+        "app-nonunitality-the-sharp-joint-error-frontier"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D12",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-12",
+      "target": "../science/paper/appendix-d.md#equation-d-12",
+      "aliases": [
+        "app-nonunitality-eq-12"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D13",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-13",
+      "target": "../science/paper/appendix-d.md#equation-d-13",
+      "aliases": [
+        "app-nonunitality-eq-13"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D14",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-14",
+      "target": "../science/paper/appendix-d.md#equation-d-14",
+      "aliases": [
+        "app-nonunitality-eq-14"
+      ],
+      "pdf_page": 25,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D15",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-15",
+      "target": "../science/paper/appendix-d.md#equation-d-15",
+      "aliases": [
+        "app-nonunitality-eq-15"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D16",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-16",
+      "target": "../science/paper/appendix-d.md#equation-d-16",
+      "aliases": [
+        "app-nonunitality-eq-16"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D17",
+      "title": "The sharp joint error frontier",
+      "latex_label": "app-nonunitality-eq-17",
+      "target": "../science/paper/appendix-d.md#equation-d-17",
+      "aliases": [
+        "app-nonunitality-eq-17"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "subsection",
+      "number": "D 5",
+      "title": "A local realization of the qubit witness",
+      "latex_label": "app-nonunitality-a-local-realization-of-the-qubit-witness",
+      "target": "../science/paper/appendix-d.md#heading-d-5",
+      "aliases": [
+        "app-nonunitality-a-local-realization-of-the-qubit-witness"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D18",
+      "title": "A local realization of the qubit witness",
+      "latex_label": "app-nonunitality-eq-18",
+      "target": "../science/paper/appendix-d.md#equation-d-18",
+      "aliases": [
+        "app-nonunitality-eq-18"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D19",
+      "title": "A local realization of the qubit witness",
+      "latex_label": "app-nonunitality-eq-19",
+      "target": "../science/paper/appendix-d.md#equation-d-19",
+      "aliases": [
+        "app-nonunitality-eq-19"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "equation",
+      "number": "D20",
+      "title": "A local realization of the qubit witness",
+      "latex_label": "app-nonunitality-eq-20",
+      "target": "../science/paper/appendix-d.md#equation-d-20",
+      "aliases": [
+        "app-nonunitality-eq-20"
+      ],
+      "pdf_page": 26,
+      "group": "Appendix D · Unitality and the nonunitality frontier"
+    },
+    {
+      "type": "appendix",
+      "number": "E",
+      "title": "Adaptive certification and its exact precision coefficient",
+      "latex_label": "app-certification",
+      "target": "../science/paper/appendix-e.md#appendix-e",
+      "aliases": [
+        "app-certification"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 1",
+      "title": "Certification task and allowed inputs",
+      "latex_label": "app-certification-certification-task-and-access-contract",
+      "target": "../science/paper/appendix-e.md#heading-e-1",
+      "aliases": [
+        "app-certification-certification-task-and-access-contract"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E1",
+      "title": "Certification task and allowed inputs",
+      "latex_label": "app-certification-eq-1",
+      "target": "../science/paper/appendix-e.md#equation-e-1",
+      "aliases": [
+        "app-certification-eq-1"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 2",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-geometry-and-risk-identities",
+      "target": "../science/paper/appendix-e.md#heading-e-2",
+      "aliases": [
+        "app-certification-geometry-and-risk-identities"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E2",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-eq-2",
+      "target": "../science/paper/appendix-e.md#equation-e-2",
+      "aliases": [
+        "app-certification-eq-2"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E3",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-eq-3",
+      "target": "../science/paper/appendix-e.md#equation-e-3",
+      "aliases": [
+        "app-certification-eq-3"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E4",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-eq-4",
+      "target": "../science/paper/appendix-e.md#equation-e-4",
+      "aliases": [
+        "app-certification-eq-4"
+      ],
+      "pdf_page": 27,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E5",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-eq-5",
+      "target": "../science/paper/appendix-e.md#equation-e-5",
+      "aliases": [
+        "app-certification-eq-5"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E6",
+      "title": "Geometry and risk identities",
+      "latex_label": "app-certification-eq-6",
+      "target": "../science/paper/appendix-e.md#equation-e-6",
+      "aliases": [
+        "app-certification-eq-6"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 3",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-adaptive-cq-fidelity-lemma",
+      "target": "../science/paper/appendix-e.md#heading-e-3",
+      "aliases": [
+        "app-certification-adaptive-cq-fidelity-lemma"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E7",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-eq-7",
+      "target": "../science/paper/appendix-e.md#equation-e-7",
+      "aliases": [
+        "app-certification-eq-7"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E8",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-eq-8",
+      "target": "../science/paper/appendix-e.md#equation-e-8",
+      "aliases": [
+        "app-certification-eq-8"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E9",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-eq-9",
+      "target": "../science/paper/appendix-e.md#equation-e-9",
+      "aliases": [
+        "app-certification-eq-9"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E10",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-eq-10",
+      "target": "../science/paper/appendix-e.md#equation-e-10",
+      "aliases": [
+        "app-certification-eq-10"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E11",
+      "title": "Adaptive cq fidelity lemma",
+      "latex_label": "app-certification-eq-11",
+      "target": "../science/paper/appendix-e.md#equation-e-11",
+      "aliases": [
+        "app-certification-eq-11"
+      ],
+      "pdf_page": 28,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 4",
+      "title": "Fixed-menu minimax duality",
+      "latex_label": "app-certification-fixed-menu-minimax-duality",
+      "target": "../science/paper/appendix-e.md#heading-e-4",
+      "aliases": [
+        "app-certification-fixed-menu-minimax-duality"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E12",
+      "title": "Fixed-menu minimax duality",
+      "latex_label": "app-certification-eq-12",
+      "target": "../science/paper/appendix-e.md#equation-e-12",
+      "aliases": [
+        "app-certification-eq-12"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E13",
+      "title": "Fixed-menu minimax duality",
+      "latex_label": "app-certification-eq-13",
+      "target": "../science/paper/appendix-e.md#equation-e-13",
+      "aliases": [
+        "app-certification-eq-13"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E14",
+      "title": "Fixed-menu minimax duality",
+      "latex_label": "app-certification-eq-14",
+      "target": "../science/paper/appendix-e.md#equation-e-14",
+      "aliases": [
+        "app-certification-eq-14"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 5",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-exact-multi-kraus-adversary",
+      "target": "../science/paper/appendix-e.md#heading-e-5",
+      "aliases": [
+        "app-certification-exact-multi-kraus-adversary"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E15",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-15",
+      "target": "../science/paper/appendix-e.md#equation-e-15",
+      "aliases": [
+        "app-certification-eq-15"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E16",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-16",
+      "target": "../science/paper/appendix-e.md#equation-e-16",
+      "aliases": [
+        "app-certification-eq-16"
+      ],
+      "pdf_page": 29,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E17",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-17",
+      "target": "../science/paper/appendix-e.md#equation-e-17",
+      "aliases": [
+        "app-certification-eq-17"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E18",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-18",
+      "target": "../science/paper/appendix-e.md#equation-e-18",
+      "aliases": [
+        "app-certification-eq-18"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E19",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-19",
+      "target": "../science/paper/appendix-e.md#equation-e-19",
+      "aliases": [
+        "app-certification-eq-19"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E20",
+      "title": "Exact multi-Kraus adversary",
+      "latex_label": "app-certification-eq-20",
+      "target": "../science/paper/appendix-e.md#equation-e-20",
+      "aliases": [
+        "app-certification-eq-20"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 6",
+      "title": "Finite-sample sandwich",
+      "latex_label": "app-certification-finite-sample-sandwich",
+      "target": "../science/paper/appendix-e.md#heading-e-6",
+      "aliases": [
+        "app-certification-finite-sample-sandwich"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E21",
+      "title": "Finite-sample sandwich",
+      "latex_label": "app-certification-eq-21",
+      "target": "../science/paper/appendix-e.md#equation-e-21",
+      "aliases": [
+        "app-certification-eq-21"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E22",
+      "title": "Finite-sample sandwich",
+      "latex_label": "app-certification-eq-22",
+      "target": "../science/paper/appendix-e.md#equation-e-22",
+      "aliases": [
+        "app-certification-eq-22"
+      ],
+      "pdf_page": 30,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 7",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-exact-optimized-sampling-coefficient",
+      "target": "../science/paper/appendix-e.md#heading-e-7",
+      "aliases": [
+        "app-certification-exact-optimized-sampling-coefficient"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E23",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-eq-24",
+      "target": "../science/paper/appendix-e.md#equation-e-23",
+      "aliases": [
+        "app-certification-eq-24"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E24",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-eq-25",
+      "target": "../science/paper/appendix-e.md#equation-e-24",
+      "aliases": [
+        "app-certification-eq-25"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E25",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-eq-26",
+      "target": "../science/paper/appendix-e.md#equation-e-25",
+      "aliases": [
+        "app-certification-eq-26"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E26",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-eq-27",
+      "target": "../science/paper/appendix-e.md#equation-e-26",
+      "aliases": [
+        "app-certification-eq-27"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E27",
+      "title": "Completion of the proof of Theorem 3",
+      "latex_label": "app-certification-eq-28",
+      "target": "../science/paper/appendix-e.md#equation-e-27",
+      "aliases": [
+        "app-certification-eq-28"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 8",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-complete-precision-trichotomy",
+      "target": "../science/paper/appendix-e.md#heading-e-8",
+      "aliases": [
+        "app-certification-complete-precision-trichotomy"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E28",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-eq-29",
+      "target": "../science/paper/appendix-e.md#equation-e-28",
+      "aliases": [
+        "app-certification-eq-29"
+      ],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "table",
+      "number": null,
+      "title": "Optimal precision orders by probe geometry",
+      "latex_label": null,
+      "target": "../science/paper/appendix-e.md#table-e-1",
+      "aliases": [],
+      "pdf_page": 31,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E29",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-eq-30",
+      "target": "../science/paper/appendix-e.md#equation-e-29",
+      "aliases": [
+        "app-certification-eq-30"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E30",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-eq-31",
+      "target": "../science/paper/appendix-e.md#equation-e-30",
+      "aliases": [
+        "app-certification-eq-31"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E31",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-eq-32",
+      "target": "../science/paper/appendix-e.md#equation-e-31",
+      "aliases": [
+        "app-certification-eq-32"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E32",
+      "title": "Complete precision trichotomy",
+      "latex_label": "app-certification-eq-33",
+      "target": "../science/paper/appendix-e.md#equation-e-32",
+      "aliases": [
+        "app-certification-eq-33"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 9",
+      "title": "Trusted pure target references",
+      "latex_label": "app-certification-trusted-pure-target-references",
+      "target": "../science/paper/appendix-e.md#heading-e-9",
+      "aliases": [
+        "app-certification-trusted-pure-target-references"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E33",
+      "title": "Trusted pure target references",
+      "latex_label": "app-certification-eq-34",
+      "target": "../science/paper/appendix-e.md#equation-e-33",
+      "aliases": [
+        "app-certification-eq-34"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E34",
+      "title": "Trusted pure target references",
+      "latex_label": "app-certification-eq-35",
+      "target": "../science/paper/appendix-e.md#equation-e-34",
+      "aliases": [
+        "app-certification-eq-35"
+      ],
+      "pdf_page": 32,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 10",
+      "title": "Shrinking acceptance tolerance",
+      "latex_label": "app-certification-shrinking-acceptance-tolerance",
+      "target": "../science/paper/appendix-e.md#heading-e-10",
+      "aliases": [
+        "app-certification-shrinking-acceptance-tolerance"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E35",
+      "title": "Shrinking acceptance tolerance",
+      "latex_label": "app-certification-eq-36",
+      "target": "../science/paper/appendix-e.md#equation-e-35",
+      "aliases": [
+        "app-certification-eq-36"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E36",
+      "title": "Shrinking acceptance tolerance",
+      "latex_label": "app-certification-eq-37",
+      "target": "../science/paper/appendix-e.md#equation-e-36",
+      "aliases": [
+        "app-certification-eq-37"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E37",
+      "title": "Shrinking acceptance tolerance",
+      "latex_label": "app-certification-eq-38",
+      "target": "../science/paper/appendix-e.md#equation-e-37",
+      "aliases": [
+        "app-certification-eq-38"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "subsection",
+      "number": "E 11",
+      "title": "Fixed noisy baselines have a different exponent",
+      "latex_label": "app-certification-fixed-noisy-baselines-have-a-different-exponent",
+      "target": "../science/paper/appendix-e.md#heading-e-11",
+      "aliases": [
+        "app-certification-fixed-noisy-baselines-have-a-different-exponent"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E38",
+      "title": "Fixed noisy baselines have a different exponent",
+      "latex_label": "app-certification-eq-39",
+      "target": "../science/paper/appendix-e.md#equation-e-38",
+      "aliases": [
+        "app-certification-eq-39"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E39",
+      "title": "Fixed noisy baselines have a different exponent",
+      "latex_label": "app-certification-eq-40",
+      "target": "../science/paper/appendix-e.md#equation-e-39",
+      "aliases": [
+        "app-certification-eq-40"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E40",
+      "title": "Fixed noisy baselines have a different exponent",
+      "latex_label": "app-certification-eq-41",
+      "target": "../science/paper/appendix-e.md#equation-e-40",
+      "aliases": [
+        "app-certification-eq-41"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "equation",
+      "number": "E41",
+      "title": "Fixed noisy baselines have a different exponent",
+      "latex_label": "app-certification-eq-42",
+      "target": "../science/paper/appendix-e.md#equation-e-41",
+      "aliases": [
+        "app-certification-eq-42"
+      ],
+      "pdf_page": 33,
+      "group": "Appendix E · Adaptive certification and its exact precision coefficient"
+    },
+    {
+      "type": "appendix",
+      "number": "F",
+      "title": "Uniform bounds for independent qubit channels",
+      "latex_label": "app-product-channels",
+      "target": "../science/paper/appendix-f.md#appendix-f",
+      "aliases": [
+        "app-product-channels"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 1",
+      "title": "Independent-channel model and task",
+      "latex_label": "app-product-channels-product-promise-and-operational-task",
+      "target": "../science/paper/appendix-f.md#heading-f-1",
+      "aliases": [
+        "app-product-channels-product-promise-and-operational-task"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F1",
+      "title": "Independent-channel model and task",
+      "latex_label": "app-product-channels-eq-1",
+      "target": "../science/paper/appendix-f.md#equation-f-1",
+      "aliases": [
+        "app-product-channels-eq-1"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F2",
+      "title": "Independent-channel model and task",
+      "latex_label": "app-product-channels-eq-2",
+      "target": "../science/paper/appendix-f.md#equation-f-2",
+      "aliases": [
+        "app-product-channels-eq-2"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 2",
+      "title": "Product identities",
+      "latex_label": "app-product-channels-product-identities",
+      "target": "../science/paper/appendix-f.md#heading-f-2",
+      "aliases": [
+        "app-product-channels-product-identities"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F3",
+      "title": "Product identities",
+      "latex_label": "app-product-channels-eq-3",
+      "target": "../science/paper/appendix-f.md#equation-f-3",
+      "aliases": [
+        "app-product-channels-eq-3"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F4",
+      "title": "Product identities",
+      "latex_label": "app-product-channels-eq-4",
+      "target": "../science/paper/appendix-f.md#equation-f-4",
+      "aliases": [
+        "app-product-channels-eq-4"
+      ],
+      "pdf_page": 34,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F5",
+      "title": "Product identities",
+      "latex_label": "app-product-channels-eq-5",
+      "target": "../science/paper/appendix-f.md#equation-f-5",
+      "aliases": [
+        "app-product-channels-eq-5"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 3",
+      "title": "Matching two-direction law",
+      "latex_label": "app-product-channels-matching-two-direction-law",
+      "target": "../science/paper/appendix-f.md#heading-f-3",
+      "aliases": [
+        "app-product-channels-matching-two-direction-law"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F6",
+      "title": "Matching two-direction law",
+      "latex_label": "app-product-channels-eq-6",
+      "target": "../science/paper/appendix-f.md#equation-f-6",
+      "aliases": [
+        "app-product-channels-eq-6"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsubsection",
+      "number": "F 3 a",
+      "title": "Upper bound",
+      "latex_label": "app-product-channels-upper-bound",
+      "target": "../science/paper/appendix-f.md#heading-f-3-a",
+      "aliases": [
+        "app-product-channels-upper-bound"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F7",
+      "title": "Upper bound",
+      "latex_label": "app-product-channels-eq-7",
+      "target": "../science/paper/appendix-f.md#equation-f-7",
+      "aliases": [
+        "app-product-channels-eq-7"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F8",
+      "title": "Upper bound",
+      "latex_label": "app-product-channels-eq-8",
+      "target": "../science/paper/appendix-f.md#equation-f-8",
+      "aliases": [
+        "app-product-channels-eq-8"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F9",
+      "title": "Upper bound",
+      "latex_label": "app-product-channels-eq-9",
+      "target": "../science/paper/appendix-f.md#equation-f-9",
+      "aliases": [
+        "app-product-channels-eq-9"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsubsection",
+      "number": "F 3 b",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-lower-bound-and-its-uniform-calibration",
+      "target": "../science/paper/appendix-f.md#heading-f-3-b",
+      "aliases": [
+        "app-product-channels-lower-bound-and-its-uniform-calibration"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F10",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-10",
+      "target": "../science/paper/appendix-f.md#equation-f-10",
+      "aliases": [
+        "app-product-channels-eq-10"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F11",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-11",
+      "target": "../science/paper/appendix-f.md#equation-f-11",
+      "aliases": [
+        "app-product-channels-eq-11"
+      ],
+      "pdf_page": 35,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F12",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-12",
+      "target": "../science/paper/appendix-f.md#equation-f-12",
+      "aliases": [
+        "app-product-channels-eq-12"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F13",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-13",
+      "target": "../science/paper/appendix-f.md#equation-f-13",
+      "aliases": [
+        "app-product-channels-eq-13"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F14",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-14",
+      "target": "../science/paper/appendix-f.md#equation-f-14",
+      "aliases": [
+        "app-product-channels-eq-14"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F15",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-15",
+      "target": "../science/paper/appendix-f.md#equation-f-15",
+      "aliases": [
+        "app-product-channels-eq-15"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F16",
+      "title": "Lower bound and its uniform calibration",
+      "latex_label": "app-product-channels-eq-16",
+      "target": "../science/paper/appendix-f.md#equation-f-16",
+      "aliases": [
+        "app-product-channels-eq-16"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 4",
+      "title": "An exact three-probe inequality",
+      "latex_label": "app-product-channels-an-exact-three-probe-inequality",
+      "target": "../science/paper/appendix-f.md#heading-f-4",
+      "aliases": [
+        "app-product-channels-an-exact-three-probe-inequality"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F17",
+      "title": "An exact three-probe inequality",
+      "latex_label": "app-product-channels-eq-17",
+      "target": "../science/paper/appendix-f.md#equation-f-17",
+      "aliases": [
+        "app-product-channels-eq-17"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsubsection",
+      "number": "F 4 a",
+      "title": "Product inequality",
+      "latex_label": "app-product-channels-product-inequality",
+      "target": "../science/paper/appendix-f.md#heading-f-4-a",
+      "aliases": [
+        "app-product-channels-product-inequality"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F18",
+      "title": "Product inequality",
+      "latex_label": "app-product-channels-eq-18",
+      "target": "../science/paper/appendix-f.md#equation-f-18",
+      "aliases": [
+        "app-product-channels-eq-18"
+      ],
+      "pdf_page": 36,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F19",
+      "title": "Product inequality",
+      "latex_label": "app-product-channels-eq-19",
+      "target": "../science/paper/appendix-f.md#equation-f-19",
+      "aliases": [
+        "app-product-channels-eq-19"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F20",
+      "title": "Product inequality",
+      "latex_label": "app-product-channels-eq-20",
+      "target": "../science/paper/appendix-f.md#equation-f-20",
+      "aliases": [
+        "app-product-channels-eq-20"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsubsection",
+      "number": "F 4 b",
+      "title": "Global coefficient",
+      "latex_label": "app-product-channels-global-coefficient",
+      "target": "../science/paper/appendix-f.md#heading-f-4-b",
+      "aliases": [
+        "app-product-channels-global-coefficient"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F21",
+      "title": "Global coefficient",
+      "latex_label": "app-product-channels-eq-21",
+      "target": "../science/paper/appendix-f.md#equation-f-21",
+      "aliases": [
+        "app-product-channels-eq-21"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F22",
+      "title": "Global coefficient",
+      "latex_label": "app-product-channels-eq-22",
+      "target": "../science/paper/appendix-f.md#equation-f-22",
+      "aliases": [
+        "app-product-channels-eq-22"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F23",
+      "title": "Global coefficient",
+      "latex_label": "app-product-channels-eq-23",
+      "target": "../science/paper/appendix-f.md#equation-f-23",
+      "aliases": [
+        "app-product-channels-eq-23"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 5",
+      "title": "Three-direction sample complexity and exact coefficient",
+      "latex_label": "app-product-channels-three-direction-sample-complexity-and-exact-coefficient",
+      "target": "../science/paper/appendix-f.md#heading-f-5",
+      "aliases": [
+        "app-product-channels-three-direction-sample-complexity-and-exact-coefficient"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F24",
+      "title": "Three-direction sample complexity and exact coefficient",
+      "latex_label": "app-product-channels-eq-24",
+      "target": "../science/paper/appendix-f.md#equation-f-24",
+      "aliases": [
+        "app-product-channels-eq-24"
+      ],
+      "pdf_page": 37,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F25",
+      "title": "Three-direction sample complexity and exact coefficient",
+      "latex_label": "app-product-channels-eq-25",
+      "target": "../science/paper/appendix-f.md#equation-f-25",
+      "aliases": [
+        "app-product-channels-eq-25"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F26",
+      "title": "Three-direction sample complexity and exact coefficient",
+      "latex_label": "app-product-channels-explicit-coefficient-adversary",
+      "target": "../science/paper/appendix-f.md#equation-f-26",
+      "aliases": [
+        "app-product-channels-explicit-coefficient-adversary"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F27",
+      "title": "Three-direction sample complexity and exact coefficient",
+      "latex_label": "app-product-channels-eq-26",
+      "target": "../science/paper/appendix-f.md#equation-f-27",
+      "aliases": [
+        "app-product-channels-eq-26"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 6",
+      "title": "A local physical realization of the hard channel",
+      "latex_label": "app-product-channels-a-local-physical-realization-of-the-hard-channel",
+      "target": "../science/paper/appendix-f.md#heading-f-6",
+      "aliases": [
+        "app-product-channels-a-local-physical-realization-of-the-hard-channel"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "subsection",
+      "number": "F 7",
+      "title": "Physical resource scaling",
+      "latex_label": "app-product-channels-physical-resources-and-scope",
+      "target": "../science/paper/appendix-f.md#heading-f-7",
+      "aliases": [
+        "app-product-channels-physical-resources-and-scope"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "equation",
+      "number": "F28",
+      "title": "Physical resource scaling",
+      "latex_label": "app-product-channels-eq-29",
+      "target": "../science/paper/appendix-f.md#equation-f-28",
+      "aliases": [
+        "app-product-channels-eq-29"
+      ],
+      "pdf_page": 38,
+      "group": "Appendix F · Uniform bounds for independent qubit channels"
+    },
+    {
+      "type": "bibliography",
+      "number": null,
+      "title": "References",
+      "latex_label": null,
+      "target": "../science/paper/references.md#references",
+      "aliases": [],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "1",
+      "title": "Complete characterization of a quantum process: The two-bit quantum gate",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-1",
+      "aliases": [
+        "cite-poyatos-et-al-1997"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "2",
+      "title": "Quantum process fidelity bounds from sets of input states",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-2",
+      "aliases": [
+        "cite-mayer-knill-2018"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "3",
+      "title": "Mayer–Knill process-infidelity transition",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-3",
+      "aliases": [
+        "cite-trureturing-2026"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "4",
+      "title": "Efficient verification of quantum gates with local operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-4",
+      "aliases": [
+        "cite-zhu-zhang-2020"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "5",
+      "title": "Minimum number of experimental settings required to verify bipartite pure states and unitaries",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-5",
+      "aliases": [
+        "cite-li-et-al-2021"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "6",
+      "title": "Complementary classical fidelities as an efficient criterion for the evaluation of experimentally realized quantum operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-6",
+      "aliases": [
+        "cite-hofmann-2005"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "7",
+      "title": "Minimum number of input states required for quantum gate characterization",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-7",
+      "aliases": [
+        "cite-reich-et-al-2013"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "8",
+      "title": "Bounds on quantum process fidelity from minimum required number of quantum state fidelity measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-8",
+      "aliases": [
+        "cite-fiurasek-sedlak-2014"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "9",
+      "title": "Quantum process tomography of unitary and near-unitary maps",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-9",
+      "aliases": [
+        "cite-baldwin-et-al-2014"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "10",
+      "title": "Quantum channel certification with incoherent measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-10",
+      "aliases": [
+        "cite-fawzi-et-al-2023"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "11",
+      "title": "Strict hierarchy for quantum channel certification to unitary",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-11",
+      "aliases": [
+        "cite-chen-et-al-2026"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "12",
+      "title": "Sharp transitions of copy complexity in local certification of typical pure states",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-12",
+      "aliases": [
+        "cite-cao-bai-2026"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "13",
+      "title": "Beyond the stabilizer norm: Physicality and resource allocation in Pauli-limited quantum certification",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-13",
+      "aliases": [
+        "cite-savadatti-zhang-2026"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "14",
+      "title": "Training deep quantum neural networks",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-14",
+      "aliases": [
+        "cite-beer-et-al-2020"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "15",
+      "title": "Quantum-assisted quantum compiling",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-15",
+      "aliases": [
+        "cite-khatri-et-al-2019"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "16",
+      "title": "Generalization in quantum machine learning from few training data",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-16",
+      "aliases": [
+        "cite-caro-et-al-2022"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "17",
+      "title": "Out-of-distribution generalization for learning quantum dynamics",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-17",
+      "aliases": [
+        "cite-caro-et-al-2023"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "18",
+      "title": "Sending entanglement through noisy quantum channels",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-18",
+      "aliases": [
+        "cite-schumacher-1996"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "19",
+      "title": "General teleportation channel, singlet fraction, and quasidistillation",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-19",
+      "aliases": [
+        "cite-horodecki-et-al-1999"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "20",
+      "title": "A simple formula for the average gate fidelity of a quantum dynamical operation",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-20",
+      "aliases": [
+        "cite-nielsen-2002"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "21",
+      "title": "Linear transformations which preserve trace and positive semidefiniteness of operators",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-21",
+      "aliases": [
+        "cite-jamiolkowski-1972"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "22",
+      "title": "Completely positive linear maps on complex matrices",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-22",
+      "aliases": [
+        "cite-choi-1975"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "23",
+      "title": "Positive functions on C*-algebras",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-23",
+      "aliases": [
+        "cite-stinespring-1955"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "24",
+      "title": "Lower bounds on the maximum cross correlation of signals",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-24",
+      "aliases": [
+        "cite-welch-1974"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "25",
+      "title": "Grassmannian frames with applications to coding and communication",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-25",
+      "aliases": [
+        "cite-strohmer-heath-2003"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "26",
+      "title": "Adjustment of an inverse matrix corresponding to a change in one element of a given matrix",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-26",
+      "aliases": [
+        "cite-sherman-morrison-1950"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "27",
+      "title": "Tight informationally complete quantum measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-27",
+      "aliases": [
+        "cite-scott-2006"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "28",
+      "title": "Optimal state-determination by mutually unbiased measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-28",
+      "aliases": [
+        "cite-wootters-fields-1989"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "29",
+      "title": "Phase-space contraction and quantum operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-29",
+      "aliases": [
+        "cite-garcia-mata-et-al-2005"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "30",
+      "title": "Jarzynski equality for quantum stochastic maps",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-30",
+      "aliases": [
+        "cite-rastegin-zyczkowski-2014"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "31",
+      "title": "Optimal verification of entangled states with local measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-31",
+      "aliases": [
+        "cite-pallister-et-al-2018"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "32",
+      "title": "On general minimax theorems",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-32",
+      "aliases": [
+        "cite-sion-1958"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "33",
+      "title": "The “transition probability” in the state space of a *-algebra",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-33",
+      "aliases": [
+        "cite-uhlmann-1976"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "34",
+      "title": "Fidelity for mixed quantum states",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-34",
+      "aliases": [
+        "cite-jozsa-1994"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "35",
+      "title": "The Theory of Quantum Information",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-35",
+      "aliases": [
+        "cite-watrous-2018"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "36",
+      "title": "Amortized channel divergence for asymptotic quantum channel discrimination",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-36",
+      "aliases": [
+        "cite-wilde-et-al-2020"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "37",
+      "title": "Usefulness of adaptive strategies in asymptotic quantum channel discrimination",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-37",
+      "aliases": [
+        "cite-salek-et-al-2022"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "38",
+      "title": "Composite classical and quantum channel discrimination",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-38",
+      "aliases": [
+        "cite-bergh-et-al-2023"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "39",
+      "title": "Detecting crosstalk errors in quantum information processors",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-39",
+      "aliases": [
+        "cite-sarovar-et-al-2020"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "40",
+      "title": "Efficient assessment of process fidelity",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-40",
+      "aliases": [
+        "cite-greenaway-et-al-2021"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "41",
+      "title": "A short note on the 0-fidelity",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-41",
+      "aliases": [
+        "cite-mayer-2021"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "42",
+      "title": "Efficient experimental verification of quantum gates with local operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-42",
+      "aliases": [
+        "cite-zhang-et-al-2022"
+      ],
+      "pdf_page": 39,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "43",
+      "title": "Statistical distance and the geometry of quantum states",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-43",
+      "aliases": [
+        "cite-braunstein-caves-1994"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "44",
+      "title": "Comparison of two unknown pure quantum states",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-44",
+      "aliases": [
+        "cite-barnett-et-al-2003"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "45",
+      "title": "Direct fidelity estimation from few Pauli measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-45",
+      "aliases": [
+        "cite-flammia-liu-2011"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "46",
+      "title": "Practical characterization of quantum devices without tomography",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-46",
+      "aliases": [
+        "cite-da-silva-et-al-2011"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "47",
+      "title": "Scalable and robust randomized benchmarking of quantum processes",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-47",
+      "aliases": [
+        "cite-magesan-et-al-2011"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "48",
+      "title": "Classical certification of quantum gates under the dimension assumption",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-48",
+      "aliases": [
+        "cite-noller-et-al-2025"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "49",
+      "title": "Sound and efficient certification of high-quality qubit operations: Theory and experiment",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-49",
+      "aliases": [
+        "cite-miklin-et-al-2026"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "50",
+      "title": "Quantum Training Robustness project repository",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-50",
+      "aliases": [
+        "cite-quantum-training-robustness-repository"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "51",
+      "title": "General state changes in quantum theory",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-51",
+      "aliases": [
+        "cite-kraus-1971"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "52",
+      "title": "Completely positive dynamical semigroups of N-level systems",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-52",
+      "aliases": [
+        "cite-gorini-et-al-1976"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "53",
+      "title": "On the generators of quantum dynamical semigroups",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-53",
+      "aliases": [
+        "cite-lindblad-1976"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "54",
+      "title": "Preparation of entangled states by quantum Markov processes",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-54",
+      "aliases": [
+        "cite-kraus-et-al-2008"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "55",
+      "title": "The dependence graph for bases in matroids",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-55",
+      "aliases": [
+        "cite-krogdahl-1977"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "56",
+      "title": "Symmetric informationally complete quantum measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-56",
+      "aliases": [
+        "cite-renes-et-al-2004"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "57",
+      "title": "Weighted complex projective 2-designs from bases: Optimal state determination by orthogonal measurements",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-57",
+      "aliases": [
+        "cite-roy-scott-2007"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "58",
+      "title": "Fixed points of quantum operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-58",
+      "aliases": [
+        "cite-arias-et-al-2002"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "59",
+      "title": "Adaptive versus nonadaptive strategies for quantum channel discrimination",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-59",
+      "aliases": [
+        "cite-harrow-et-al-2010"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "60",
+      "title": "Optimal discrimination of quantum operations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-60",
+      "aliases": [
+        "cite-sacchi-2005"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "61",
+      "title": "Quantum fingerprinting",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-61",
+      "aliases": [
+        "cite-buhrman-et-al-2001"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "62",
+      "title": "A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-62",
+      "aliases": [
+        "cite-chernoff-1952"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    },
+    {
+      "type": "reference",
+      "number": "63",
+      "title": "Concentration Inequalities: A Nonasymptotic Theory of Independence",
+      "latex_label": null,
+      "target": "../science/paper/references.md#reference-63",
+      "aliases": [
+        "cite-boucheron-et-al-2013"
+      ],
+      "pdf_page": 40,
+      "group": "References"
+    }
+  ]
+}

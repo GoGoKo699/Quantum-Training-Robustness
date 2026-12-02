@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check repository navigation and the common learning map, without network access.
+"""Check repository navigation, the learning map, and the arXiv paper map.
 
 These are source checks, not mathematical proof or hosted-rendering validation.
 """
@@ -7,10 +7,13 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+EXPLICIT_ANCHOR = re.compile(r'<a\s+id=["\']([^"\']+)')
+MARKDOWN_LINK = re.compile(r'\[[^\]\n]+\]\(([^\s)]+)\)')
 FIELDS = (
     'Central question', 'Understanding target', 'Dependencies and story role',
     'Conceptual connection', 'Sources',
@@ -19,7 +22,7 @@ FIELDS = (
 
 def anchors(text: str) -> set[str]:
     """Collect explicit IDs and the heading slugs used by these Markdown files."""
-    result = set(re.findall(r'<a\s+id=[\"\']([^\"\']+)', text))
+    result = set(EXPLICIT_ANCHOR.findall(text))
     seen: dict[str, int] = {}
     in_fence = False
     for line in text.splitlines():
@@ -89,22 +92,74 @@ def source_math(text: str, name: str) -> int:
     return len(math_expressions(text, name))
 
 
+def check_paper_map(root: Path, documents: dict[Path, str]) -> int:
+    review = root / 'review'
+    article = root / 'science/paper'
+    source = review / 'paper-map.json'
+    mapping = json.loads(source.read_text(encoding='utf-8'))
+
+    article_anchors = set()
+    for path, content in documents.items():
+        if path.is_relative_to(article):
+            explicit_ids = EXPLICIT_ANCHOR.findall(content)
+            if len(explicit_ids) != len(set(explicit_ids)):
+                raise AssertionError(f'{path.relative_to(root)}: duplicate paper anchor')
+            article_anchors.update((path, item_id) for item_id in explicit_ids)
+    if not article_anchors:
+        raise AssertionError('The arXiv article has no explicit item anchors')
+
+    mapped_anchors = set()
+    mapped_links = []
+    for item in mapping['items']:
+        link = item['target']
+        parsed = urlsplit(link)
+        if parsed.scheme or parsed.netloc or parsed.query:
+            raise AssertionError(f'paper-map.json: invalid paper item target {link}')
+        path = (review / unquote(parsed.path)).resolve()
+        for item_id in [unquote(parsed.fragment), *item.get('aliases', [])]:
+            target = path, item_id
+            if target not in article_anchors:
+                raise AssertionError(f'paper-map.json: invalid paper item anchor {link} ({item_id})')
+            if target in mapped_anchors:
+                raise AssertionError(f'paper-map.json: duplicate paper item anchor {link} ({item_id})')
+            mapped_anchors.add(target)
+        if type(item['pdf_page']) is not int or item['pdf_page'] < 1:
+            raise AssertionError(f'paper-map.json: invalid PDF page for {link}')
+        mapped_links.append(link)
+    if missing := article_anchors - mapped_anchors:
+        path, item_id = min(missing)
+        raise AssertionError(f'paper-map.json: missing item {path.relative_to(root)}#{item_id}')
+
+    human_map = documents[review / 'PAPER_MAP.md']
+    table_links = [
+        link
+        for row in human_map.splitlines()
+        if row.startswith('|')
+        for link in MARKDOWN_LINK.findall(row)
+        if link.startswith('../science/paper/') and '#' in link
+    ]
+    if Counter(table_links) != Counter(mapped_links):
+        raise AssertionError('Paper map Markdown and JSON targets differ')
+    return len(mapped_links)
+
+
 def audit(root: Path = ROOT) -> dict:
-    docs = sorted([*root.rglob('*.md'), root / 'llms.txt'])
+    root = root.resolve()
+    docs = sorted(root.rglob('*.md'))
     docs = [p for p in docs if '.git' not in p.parts and 'review-output' not in p.parts]
     text = {p.resolve(): p.read_text(encoding='utf-8') for p in docs}
     known_anchors = {p: anchors(t) for p, t in text.items()}
     links = 0
     math = 0
     for path, value in text.items():
-        name = str(path.relative_to(root.resolve()))
+        name = str(path.relative_to(root))
         math += source_math(value, name)
-        for match in re.finditer(r'\[[^\]\n]+\]\(([^\s)]+)\)', value):
+        for match in MARKDOWN_LINK.finditer(value):
             target = urlsplit(match[1])
             if target.scheme or target.netloc:
                 continue
             dest = (path.parent / unquote(target.path)).resolve() if target.path else path
-            if not dest.is_relative_to(root.resolve()):
+            if not dest.is_relative_to(root):
                 raise AssertionError(f'{name}: link leaves the repository: {match[1]}')
             if not dest.exists():
                 raise AssertionError(f'{name}: missing link target: {match[1]}')
@@ -135,17 +190,18 @@ def audit(root: Path = ROOT) -> dict:
                 dependencies += 1
     if list(root.rglob('COACHING.md')) or (root / 'manuscript').exists():
         raise AssertionError('Personal coaching or an obsolete manuscript entrypoint is present')
-    for relative in ['README.md', 'llms.txt', 'learning/MILESTONES.md', 'learning/WATROUS_BRIDGE.md']:
+    for relative in ['README.md', 'learning/MILESTONES.md', 'learning/WATROUS_BRIDGE.md']:
         if 'Watrous' not in (root / relative).read_text(encoding='utf-8'):
             raise AssertionError(f'{relative}: missing selected anchor')
     return {
         'documents': len(docs), 'relative_links': links, 'math_expressions': math,
+        'paper_items': check_paper_map(root, text),
         'milestones': 30, 'required_fields': 150, 'phase_allocation': [13, 17],
         'backward_dependency_edges': dependencies,
-        'scope': 'Source syntax, file/anchor navigation, and map structure only.',
+        'scope': 'Source syntax, file/anchor navigation, and learning and paper map structure.',
     }
 
 
 if __name__ == '__main__':
     print(json.dumps(audit(), indent=2))
-    print('PASS source structure and learning-map checks')
+    print('PASS source structure, learning map, and paper map checks')

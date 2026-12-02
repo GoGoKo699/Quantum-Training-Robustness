@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the accompanying paper.
+title: Quantum Training Robustness
+type: software
+authors:
+  - family-names: Lin
+    given-names: Ruge
+    orcid: https://orcid.org/0000-0002-9297-7622
+repository-code: https://github.com/GoGoKo699/Quantum-Training-Robustness
+url: https://arxiv.org/abs/2611.40682
+license: MIT
+version: '1.2.0'
+date-released: '2026-11-20'
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Lin
+      given-names: Ruge
+      orcid: https://orcid.org/0000-0002-9297-7622
+    - family-names: Li
+      given-names: Guangxi
+      orcid: https://orcid.org/0009-0009-5481-2411
+  title: Probe Geometry and the Cost of Quantum Gate Certification
+  year: 2026
+  journal: arXiv preprint arXiv:2611.40682v1
+  url: https://arxiv.org/abs/2611.40682v1
+  identifiers:
+    - type: url
+      value: https://arxiv.org/abs/2611.40682v1
+      description: arXiv v1 (quant-ph)
