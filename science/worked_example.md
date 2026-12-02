@@ -4,7 +4,7 @@ Test the identity gate on one qubit. The jump operator of the paper’s [dissipa
 
 ## One qubit
 
-Take the jump parameter $`t=31/512`$, so $`r=\sqrt{1-2t}=15/16`$. A survival loss is the probability that an ideal projector onto the target output rejects the state. Substituting these parameters into [Eqs. (6)–(7)](paper/section-02.md#equation-6) gives the following values.
+Take the jump parameter $`t=31/512`$, so $`r=\sqrt{1-2t}=15/16`$. The survival loss is the probability of failing the ideal projection onto the target output. [Eqs. (6)–(7)](paper/section-02.md#equation-6) give the entries in the table at this parameter value.
 
 | Quantity | Exact value | Approximate percentage |
 |---|---:|---:|
@@ -22,7 +22,7 @@ As $`t`$ approaches zero, the same formulas give
 \epsilon_{S_3}\sim t/3,\qquad R\sim t/2.
 ```
 
-The two rays identify the ideal gate exactly. Their mean loss vanishes to first order. The added ray restores a first-order signal. The [companion derivation](probe_geometry.md#an-exact-qubit-example) also shows how the three-ray variance gap controls every channel at these fixed weights.
+Perfect survival on the two rays identifies the ideal gate exactly. Their mean loss vanishes to first order, and the third ray restores a first-order signal. The [companion derivation](probe_geometry.md#an-exact-qubit-example) uses the three-ray variance gap to bound the risk of every qubit channel at these fixed weights.
 
 ### Reproduce the numbers
 

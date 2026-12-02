@@ -1,6 +1,6 @@
 # Scientific map
 
-The central question is whether a finite pure-state training menu controls the error of a quantum operation on a new input. The argument proceeds from an exact operator identity to geometry, optimal design, and an operational certification theorem.
+Suppose we test a quantum operation on a finite set of pure states. What do those tests tell us about the average error on a Haar-random input? An exact operator identity turns that question into one about probe geometry. The same geometry leads to a design bound and a certification theorem.
 
 [Read the full arXiv v1 article](paper/README.md), [start with a worked qubit example](worked_example.md), or [find an item in the paper map](../review/PAPER_MAP.md). The pages below develop the companion arguments and examples by topic.
 
@@ -23,15 +23,15 @@ For a guided introduction, follow the [30 milestones](../learning/MILESTONES.md)
 | [Product channels](product_channels.md) | How does one extra global probe change the cost for independent qubit channels? | The qubit construction, the certification converse, and exact tensor factorization. |
 | [Interpretation](interpretation.md) | What do the theorems imply for quantum training and for an actual resource count? | The conclusions above; detailed proofs can be followed through the links. |
 
-For a first pass, the [worked qubit example](worked_example.md) connects the exact survival losses to a register-level call comparison. For a proof-oriented pass, follow the table from robustness through certification, then read the product-channel application.
+The [worked qubit example](worked_example.md) starts from exact survival losses and connects them to the number of calls for a register. To follow the proofs, read from robustness through certification in the table, then turn to product channels.
 
 ## The chain of claims
 
-For a fixed weighted ensemble of rays, the exact Kraus identities relate training error and Haar risk to quadratic forms on operators. Their quotient yields the optimal coefficient. For a connected spanning menu with vanishing variance gap, a nonscalar, nonnormal kernel direction supplies a physical alternative with an unusually weak training signal.
+For a fixed weighted ensemble of rays, the Kraus identities express training error and Haar risk as quadratic forms on operators. Their ratio gives the optimal coefficient. If the menu spans, its overlap graph is connected, and the variance gap vanishes, a nonscalar, nonnormal operator in the kernel yields a physical channel with a weak survival-loss signal.
 
 The geometry page makes this criterion explicit in basis coordinates. The design page then bounds the best coefficient over all ensembles with a given support size and characterizes equality, including unbalanced ensembles and unequal weights.
 
-The certification page constructs one hard channel that defeats every permitted adaptive choice of probes. A fidelity converse makes that construction a lower bound for arbitrary collective output measurements. Random survival tests supply the matching upper bound. These steps turn a geometric coefficient into an optimal operational coefficient.
+The certification proof constructs a single alternative channel that is hard to distinguish from the target on every probe in the menu. The fidelity converse turns that construction into a call lower bound for every allowed adaptive strategy, including collective measurements on its outputs. Random survival tests give the matching upper bound. Optimizing over the probe weights gives the coefficient in the optimal leading call count for the fixed menu.
 
 Unitality and tensor factorization enter as additional physical assumptions. Their pages show exactly which conclusions change under each assumption and why.
 
